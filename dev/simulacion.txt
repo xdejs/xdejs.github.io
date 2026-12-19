@@ -1,0 +1,14 @@
+Banco 88 · cobertura tras 12 tests · 200 series de 24 tests por ajuste
+Uniforme cobertura 99.30 repite tras fallo / blanco / acierto 34.22 34.21 33.98
+Suave cobertura 99.07 repite tras fallo / blanco / acierto 58.00 41.40 27.31
+Inicial cobertura 98.81 repite tras fallo / blanco / acierto 67.86 49.40 25.05
+Media cobertura 98.89 repite tras fallo / blanco / acierto 67.59 48.29 23.85
+Rápida cobertura 98.90 repite tras fallo / blanco / acierto 67.26 48.16 23.26
+Intensa cobertura 99.20 repite tras fallo / blanco / acierto 73.45 56.06 25.10
+Banco 400 · cobertura tras 54 tests · 200 series de 108 tests por ajuste
+Uniforme cobertura 98.52 repite tras fallo / blanco / acierto 7.45 7.46 7.46
+Suave cobertura 98.35 repite tras fallo / blanco / acierto 13.83 9.01 5.66
+Inicial cobertura 98.00 repite tras fallo / blanco / acierto 18.98 11.41 4.79
+Media cobertura 98.17 repite tras fallo / blanco / acierto 18.70 10.74 4.64
+Rápida cobertura 98.22 repite tras fallo / blanco / acierto 18.54 10.50 4.58
+Intensa cobertura 97.66 repite tras fallo / blanco / acierto 20.76 13.81 4.46

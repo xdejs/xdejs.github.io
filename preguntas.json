@@ -1,0 +1,3766 @@
+{
+  "version": 1,
+  "fuente": "Escala de Gestión Administrativa · 2023-02-04",
+  "preguntas": [
+    {
+      "id": "cga-20230204-A-01",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 24,
+        "pregunta": "¿Qué elementos caracterizan al Estado español como un “Estado social”?",
+        "opciones": {
+          "A": "El reconocimiento a los poderes públicos para promover las condiciones (políticas públicas), para que la libertad y la igualdad del individuo sean reales y efectivas.",
+          "B": "El reconocimiento de los derechos sociales y económicos: derechos de los trabajadores, función social de la propiedad, etc.",
+          "C": "Las respuestas a) y b) son correctas.",
+          "D": "El reconocimiento de los derechos fundamentales y las libertades públicas."
+        }
+      },
+      "eu": {
+        "pagina": 2,
+        "pregunta": "Zer elementuk ezaugarritzen dute Espainiako Estatua «estatu sozial» gisa?",
+        "opciones": {
+          "A": "Botere publikoei aitortzeak haiei dagokiela beharrezkoak diren baldintzak sustatzea (politika publikoak), gizabanakoaren askatasuna eta berdintasuna benetakoak eta eraginkorrak izan daitezen.",
+          "B": "Eskubide sozial eta ekonomikoak aitortzeak: langileen eskubideak, jabetzaren funtzio soziala, etab.",
+          "C": "Aurreko a) eta b) erantzunak zuzenak dira.",
+          "D": "Oinarrizko eskubideak eta askatasun publikoak aitortzeak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 1,
+          "reserva": false,
+          "pagina_es": 24
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 30,
+          "reserva": false,
+          "pagina_es": 51
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-02",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 24,
+        "pregunta": "¿Cuáles son los valores superiores del ordenamiento jurídico español según la CE de 1978?",
+        "opciones": {
+          "A": "Solidaridad, igualdad, autonomía y libertad.",
+          "B": "Libertad, justicia, igualdad y pluralismo político.",
+          "C": "Orden y progreso.",
+          "D": "Igualdad, justicia, fraternidad y autonomía."
+        }
+      },
+      "eu": {
+        "pagina": 2,
+        "pregunta": "Zein dira Espainiako antolamendu juridikoaren balio nagusiak, 1978ko Espainiako Konstituzioaren arabera?",
+        "opciones": {
+          "A": "Elkartasuna, berdintasuna, autonomia eta askatasuna.",
+          "B": "Askatasuna, justizia, berdintasuna eta aniztasun politikoa.",
+          "C": "Ordena eta aurrerapena.",
+          "D": "Berdintasuna, justizia, senidetasuna eta autonomia."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 2,
+          "reserva": false,
+          "pagina_es": 24
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 31,
+          "reserva": false,
+          "pagina_es": 51
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-03",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 24,
+        "pregunta": "¿Cuáles son las vías procedimentales principales para realizar el control de constitucionalidad?",
+        "opciones": {
+          "A": "El recurso de amparo.",
+          "B": "El recurso de inconstitucionalidad.",
+          "C": "La cuestión de inconstitucionalidad.",
+          "D": "Las respuestas b) y c) son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 2,
+        "pregunta": "Zein dira konstituzionaltasuna kontrolatzeko prozedurazko bide nagusiak?",
+        "opciones": {
+          "A": "Babes-errekurtsoa.",
+          "B": "Konstituzio-kontrakotasuneko errekurtsoa.",
+          "C": "Konstituzio-kontrakotasuneko arazoa.",
+          "D": "Aurreko b) eta c) erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 3,
+          "reserva": false,
+          "pagina_es": 24
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 32,
+          "reserva": false,
+          "pagina_es": 51
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-04",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 24,
+        "pregunta": "La organización institucional de las Comunidades Autónomas se compone de:",
+        "opciones": {
+          "A": "Asamblea legislativa.",
+          "B": "Consejo de gobierno.",
+          "C": "Presidente.",
+          "D": "Las tres respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 2,
+        "pregunta": "Nork osatzen du autonomia-erkidegoen erakunde-antolaketa?",
+        "opciones": {
+          "A": "Batzar legegileak.",
+          "B": "Gobernu-kontseiluak.",
+          "C": "Lehendakariak.",
+          "D": "Aurreko hiru erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 4,
+          "reserva": false,
+          "pagina_es": 24
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 33,
+          "reserva": false,
+          "pagina_es": 52
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-05",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 24,
+        "pregunta": "Las funciones propias de las Asambleas legislativas de las Comunidades Autónomas son:",
+        "opciones": {
+          "A": "Elegir al presidente de la Comunidad Autónoma.",
+          "B": "Levar a cabo el control del gobierno.",
+          "C": "Ejercer la potestad legislativa.",
+          "D": "Las tres respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 2,
+        "pregunta": "Zein dira autonomia-erkidegoetako batzar legegileen eginkizun berezkoak?",
+        "opciones": {
+          "A": "Autonomia-erkidegoko lehendakaria hautatzea.",
+          "B": "Gobernuaren kontrola egitea.",
+          "C": "Legegintza-ahala egikaritzea.",
+          "D": "Aurreko hiru erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 5,
+          "reserva": false,
+          "pagina_es": 24
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 34,
+          "reserva": false,
+          "pagina_es": 52
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-06",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 24,
+        "pregunta": "El Proyecto europeo se inició oficialmente en el año:",
+        "opciones": {
+          "A": "1950.",
+          "B": "1951.",
+          "C": "1957.",
+          "D": "Ninguna de las respuestas anteriores es correcta."
+        }
+      },
+      "eu": {
+        "pagina": 3,
+        "pregunta": "Zein urtetan hasi zen ofizialki Europaren proiektua?",
+        "opciones": {
+          "A": "1950ean.",
+          "B": "1951n.",
+          "C": "1957an.",
+          "D": "Erantzun guztiak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 6,
+          "reserva": false,
+          "pagina_es": 24
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 35,
+          "reserva": false,
+          "pagina_es": 52
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-07",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 25,
+        "pregunta": "El Estatuto (art. 26) señala las siguientes características del Parlamento Vasco en materia de composición y elección de sus parlamentarios y parlamentarias:",
+        "opciones": {
+          "A": "Estará integrado por un número igual de representantes de cada Territorio Histórico.",
+          "B": "La circunscripción electoral será única: el territorio de la Comunidad autónoma del País Vasco.",
+          "C": "El Parlamento Vasco será elegido por un período de seis años.",
+          "D": "Los representantes serán elegidos por sufragio indirecto y secreto."
+        }
+      },
+      "eu": {
+        "pagina": 3,
+        "pregunta": "Estatutuak (26. art.) honela dio Eusko Legebiltzarraren osaeraz eta bertako kideen hautaketaz:",
+        "opciones": {
+          "A": "Lurralde historiko bakoitzeko ordezkari-kopuru berak osatuko du Eusko Legebiltzarra.",
+          "B": "Hauteskunde-barrutia bakarra izango da: Euskal Autonomia Erkidegoko lurraldea.",
+          "C": "Eusko Legebiltzarra sei urterako hautatuko da.",
+          "D": "Zeharkako sufragio sekretuaren bidez hautatuko dira ordezkariak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 7,
+          "reserva": false,
+          "pagina_es": 25
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 36,
+          "reserva": false,
+          "pagina_es": 52
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-08",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 25,
+        "pregunta": "Según el Estatuto (art. 27), el Parlamento vasco, de entre sus miembros, elegirá, para su organización y funcionamiento:",
+        "opciones": {
+          "A": "Un Presidente o Presidenta.",
+          "B": "Una Asamblea universal.",
+          "C": "Una Junta Directiva.",
+          "D": "Una Junta de Gobierno."
+        }
+      },
+      "eu": {
+        "pagina": 3,
+        "pregunta": "Estatutuaren arabera (27. art.), nor aukeratuko du Eusko Legebiltzarrak, bertako kideen artetik, bere antolaketa eta funtzionamendurako?",
+        "opciones": {
+          "A": "Legebiltzarreko lehendakaria.",
+          "B": "Batzar unibertsala.",
+          "C": "Zuzendaritza Batzordea.",
+          "D": "Gobernu Batzordea."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 8,
+          "reserva": false,
+          "pagina_es": 25
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 37,
+          "reserva": false,
+          "pagina_es": 52
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-09",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 25,
+        "pregunta": "Se entiende por integración de la perspectiva de género:",
+        "opciones": {
+          "A": "La adecuación de las políticas públicas del pasado a las cuestiones de género.",
+          "B": "La consideración sistemática de las diferentes situaciones, condiciones, aspiraciones y necesidades de mujeres y hombres, incorporando objetivos y actuaciones específicas dirigidas a eliminar las desigualdades y promover la igualdad en todas las políticas y acciones, a todos los niveles y en todas sus fases de planificación, ejecución y evaluación.",
+          "C": "La consolidación en las políticas públicas de la eliminación de las discriminaciones.",
+          "D": "Ninguna de las respuestas anteriores es correcta."
+        }
+      },
+      "eu": {
+        "pagina": 3,
+        "pregunta": "Zer esan nahi du «genero-ikuspegia txertatzeak»?",
+        "opciones": {
+          "A": "Iraganeko politika publikoak genero-gaietara egokitzea.",
+          "B": "Emakumeen eta gizonen egoera, baldintza, jomuga eta beharrizan ezberdinak modu sistematikoan kontsideratzea, eta, horretarako, politika eta ekintza guztietan, maila guztietan eta horien plangintza-, egikaritze- eta ebaluazio-fase guztietan, ezberdintasunak ezabatzeko eta berdintasuna sustatzeko xedea duten helburu eta jarduketa zehatzak txertatzea.",
+          "C": "Politika publikoetan diskriminazioak ezabatzeko bidea sendotzea.",
+          "D": "Erantzun guztiak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 9,
+          "reserva": false,
+          "pagina_es": 25
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 38,
+          "reserva": false,
+          "pagina_es": 53
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-10",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 25,
+        "pregunta": "Según el derecho internacional de los derechos humanos, se asigna a los Estados la obligación de:",
+        "opciones": {
+          "A": "Llevar a cabo políticas públicas en favor de los colectivos discriminados.",
+          "B": "Actuar activamente en la protección de las mujeres.",
+          "C": "Eliminar la discriminación contra hombres y mujeres en todos los ámbitos de la vida.",
+          "D": "Establecer en sus agendas públicas cuestiones como la discriminación por cuestión de género."
+        }
+      },
+      "eu": {
+        "pagina": 4,
+        "pregunta": "Giza eskubideen nazioarteko zuzenbidearen arabera, betebehar hauetatik zein ezartzen zaie estatuei?",
+        "opciones": {
+          "A": "Diskriminatutako kolektiboen aldeko politika publikoak gauzatzea.",
+          "B": "Emakumeak babesten aktiboki jardutea.",
+          "C": "Gizonen eta emakumeen aurkako diskriminazioa ezabatzea bizitzaren eremu guztietan.",
+          "D": "Beren agenda publikoetan, generoagatiko diskriminazioa jasotzea."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 10,
+          "reserva": false,
+          "pagina_es": 25
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 39,
+          "reserva": false,
+          "pagina_es": 53
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-11",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 25,
+        "pregunta": "Cuando la Ley 4/2005, de 18 de febrero, para la igualdad de mujeres y hombres, se refiere en su art. 3.7 a órganos pluripersonales se refiere a órganos tales como:",
+        "opciones": {
+          "A": "Comisiones.",
+          "B": "Consejos.",
+          "C": "Tribunales.",
+          "D": "Todas las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 4,
+        "pregunta": "Emakumeen eta Gizonen Berdintasunerako otsailaren 18ko 4/2005 Legearen 3.7 artikuluak «pertsona anitzeko organoak» aipatzen dituenean, organo hauetaz ari da, besteak beste:",
+        "opciones": {
+          "A": "Batzordeak.",
+          "B": "Kontseiluak.",
+          "C": "Epaimahaiak.",
+          "D": "Erantzun guztiak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 11,
+          "reserva": false,
+          "pagina_es": 25
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 40,
+          "reserva": false,
+          "pagina_es": 53
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-12",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 26,
+        "pregunta": "En la Administración existen varios perfiles lingüísticos:",
+        "opciones": {
+          "A": "Sí, cinco",
+          "B": "Sí, cuatro.",
+          "C": "Sí, tres.",
+          "D": "Sí, dos."
+        }
+      },
+      "eu": {
+        "pagina": 4,
+        "pregunta": "Zenbat hizkuntza-eskakizun daude Administrazioan?",
+        "opciones": {
+          "A": "Bost.",
+          "B": "Lau.",
+          "C": "Hiru.",
+          "D": "Bi."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 12,
+          "reserva": false,
+          "pagina_es": 26
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 1,
+          "reserva": false,
+          "pagina_es": 46
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-13",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 26,
+        "pregunta": "¿Cómo se realiza la acreditación de perfil lingüístico en el caso del personal al servicio de las administraciones públicas vascas?",
+        "opciones": {
+          "A": "Mediante las pruebas que al efecto se celebran en los procesos de selección de personal o en los convocados para la provisión interna de puestos de trabajo.",
+          "B": "A través de las convocatorias extraordinarias que, con esa finalidad, son realizadas bien por el Instituto Vasco de Administración Pública (IVAP) o por cualquiera de las administraciones públicas sitas en nuestra Comunidad; la periodicidad de estas pruebas es, al menos, de carácter bianual.",
+          "C": "Mediante pruebas ordinarias bianuales y pruebas específicas trianuales.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 4,
+        "pregunta": "Nola egiaztatzen da hizkuntza-eskakizuna, euskal administrazio publikoetako langileen kasuan?",
+        "opciones": {
+          "A": "Lanpostuak betetzeko hautaketa-prozesuetan edo barne-sustapenerako deialdietan horretarako berariaz egiten diren proben bitartez.",
+          "B": "Herri Arduralaritzaren Euskal Erakundeak (IVAP) edo gure autonomia-erkidegoan dagoen edozein administrazio publikok helburu horrekin egiten dituen ezohiko deialdien bidez; proba horiek bi urtean behin egiten dira, gutxienez.",
+          "C": "Bi urtean behingo ohiko proben eta hiru urtean behingo berariazko proben bidez.",
+          "D": "Aurreko erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 13,
+          "reserva": false,
+          "pagina_es": 26
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 2,
+          "reserva": false,
+          "pagina_es": 46
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-14",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 26,
+        "pregunta": "¿Qué es ELEBIDE?",
+        "opciones": {
+          "A": "El Servicio de traducción del Gobierno vasco.",
+          "B": "El Servicio para la Garantía de los Derechos Lingüísticos que la Viceconsejería de Política Lingüística puso en funcionamiento en 2008",
+          "C": "El Servicio para la formación de los empleados públicos en materia de euskara que la Viceconsejería de Política Lingüística puso en funcionamiento en 2008.",
+          "D": "El Servicio encargado de tramitar las convalidaciones de los títulos expedidos por las diferentes administraciones."
+        }
+      },
+      "eu": {
+        "pagina": 4,
+        "pregunta": "Zer da ELEBIDE?",
+        "opciones": {
+          "A": "Eusko Jaurlaritzako Itzulpen Zerbitzua.",
+          "B": "Hizkuntza Politikarako Sailburuordetzak 2008an abian jarri zuen Hizkuntza Eskubideak Bermatzeko Zerbitzua.",
+          "C": "Hizkuntza Politikarako Sailburuordetzak langile publikoei euskararen arloan prestakuntza emateko 2008an abian jarri zuen zerbitzua.",
+          "D": "Administrazio ezberdinek emandako tituluen baliozkotzeak tramitatzeaz arduratzen den zerbitzua."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 14,
+          "reserva": false,
+          "pagina_es": 26
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 3,
+          "reserva": false,
+          "pagina_es": 46
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-15",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 26,
+        "pregunta": "La CE de 1978 garantiza la protección de datos:",
+        "opciones": {
+          "A": "En el art. 18.4",
+          "B": "A lo largo del texto constitucional.",
+          "C": "Como principio rector de la política social y económica.",
+          "D": "Ninguna de las respuestas anteriores es correcta."
+        }
+      },
+      "eu": {
+        "pagina": 5,
+        "pregunta": "1978ko Espainiako Konstituzioa eta datuen babesa direla eta:",
+        "opciones": {
+          "A": "Konstituzioak 18.4 artikuluan bermatzen du datuen babesa.",
+          "B": "Konstituzioak testu osoan zehar bermatzen du datuen babesa.",
+          "C": "Datuen babesaren bermea politika sozial eta ekonomikoaren printzipio gidaria da.",
+          "D": "Erantzun guztiak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 15,
+          "reserva": false,
+          "pagina_es": 26
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 4,
+          "reserva": false,
+          "pagina_es": 46
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-16",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 26,
+        "pregunta": "Un dato de carácter personal:",
+        "opciones": {
+          "A": "Es toda información sobre persona física identificada o identificable.",
+          "B": "Es una realidad a proteger.",
+          "C": "Puede recogerse de diferentes maneras.",
+          "D": "Las tres respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 5,
+        "pregunta": "Datu pertsonalak direla eta:",
+        "opciones": {
+          "A": "Datu pertsonala da pertsona fisiko identifikatu edo identifikagarri bati buruzko informazio guztia.",
+          "B": "Babestu beharreko errealitatea da.",
+          "C": "Modu batean baino gehiagotan jaso daiteke.",
+          "D": "Aurreko hiru erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 16,
+          "reserva": false,
+          "pagina_es": 26
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 5,
+          "reserva": false,
+          "pagina_es": 46
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-17",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 27,
+        "pregunta": "¿Cuál de los siguientes colectivos no se considera persona empleada especialmente sensible a determinados riesgos?",
+        "opciones": {
+          "A": "Personas con discapacidad.",
+          "B": "Mujeres embarazadas.",
+          "C": "Menores de edad.",
+          "D": "Personas que trabajan a distancia."
+        }
+      },
+      "eu": {
+        "pagina": 5,
+        "pregunta": "Kolektibo hauetatik, zein ez da jotzen arrisku jakin batzuekiko bereziki sentibera den enplegatutzat?",
+        "opciones": {
+          "A": "Desgaitasunen bat duten langileak.",
+          "B": "Haurdun dauden emakumeak.",
+          "C": "Adingabeak.",
+          "D": "Urruneko lana egiten duten langileak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 17,
+          "reserva": false,
+          "pagina_es": 27
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 6,
+          "reserva": false,
+          "pagina_es": 47
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-18",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 27,
+        "pregunta": "Las personas trabajadoras:",
+        "opciones": {
+          "A": "No tienen ninguna obligación en materia de prevención de riesgos porque se trata de una cuestión que solo atañe al empresario.",
+          "B": "Deben velar por su propia seguridad y salud en el trabajo, en cumplimiento de las medidas de prevención que se hayan adoptado en la empresa.",
+          "C": "Deben velar por su propia seguridad y salud en el trabajo, así como por la de aquellas otras personas a las que pueda afectar su actividad profesional, en cumplimiento de las medidas de prevención que se hayan adoptado en la empresa.",
+          "D": "Deben velar por la seguridad y salud en el trabajo del resto de compañeros, así como por la de aquellas otras personas a las que pueda afectar su actividad profesional, en cumplimiento de las medidas de prevención que se hayan adoptado en la empresa."
+        }
+      },
+      "eu": {
+        "pagina": 5,
+        "pregunta": "Langileak eta haien segurtasuna eta osasuna direla eta:",
+        "opciones": {
+          "A": "Langileek ez dute inolako betebeharrik arriskuen prebentzioaren arloan, enpresaburuari soilik dagokion gaia baita.",
+          "B": "Beren laneko segurtasuna eta osasuna zaindu behar dituzte, enpresan hartu diren prebentzio- neurriak betetzeko.",
+          "C": "Beren segurtasuna eta osasuna zaindu behar dituzte lanean, bai eta beren jarduera profesionalak uki ditzakeen pertsonena ere, enpresan hartu diren prebentzio-neurriak betetzeko.",
+          "D": "Gainerako lankideen segurtasuna eta osasuna zaindu behar dituzte lanean, bai eta haien jarduera profesionalak uki ditzakeen pertsonena ere, enpresan hartu diren prebentzio-neurriak betetzeko."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 18,
+          "reserva": false,
+          "pagina_es": 27
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 7,
+          "reserva": false,
+          "pagina_es": 47
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-19",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 27,
+        "pregunta": "¿Cuál de los siguientes riesgos no se asocia a la utilización de equipos con pantallas de visualización?",
+        "opciones": {
+          "A": "Trastornos músculo-esqueléticos.",
+          "B": "Descargas eléctricas.",
+          "C": "Problemas visuales.",
+          "D": "Fatiga mental."
+        }
+      },
+      "eu": {
+        "pagina": 5,
+        "pregunta": "Arrisku hauetatik, zein ez dago lotuta bistaratze-pantailak dituzten ekipamenduak erabiltzearekin?",
+        "opciones": {
+          "A": "Muskulu- eta eskeleto-nahasmenduak.",
+          "B": "Deskarga elektrikoak.",
+          "C": "Ikusmen-arazoak.",
+          "D": "Buru-nekea."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 19,
+          "reserva": false,
+          "pagina_es": 27
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 8,
+          "reserva": false,
+          "pagina_es": 47
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-20",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 27,
+        "pregunta": "¿Cuál de las siguientes afirmaciones es correcta?",
+        "opciones": {
+          "A": "El síncope es un trastorno frecuente que afecta hasta un 3% de la población.",
+          "B": "Las causas del síncope las podemos agrupar en tres grandes grupos.",
+          "C": "Las hipoglucemias son de causa cardiaca.",
+          "D": "Cuando la causa de un síncope es banal, el cuadro reviste gravedad."
+        }
+      },
+      "eu": {
+        "pagina": 6,
+        "pregunta": "Baieztapen hauetatik, zein da zuzena?",
+        "opciones": {
+          "A": "Sinkopea ohiko nahasmendua da, biztanleriaren % 3ri eragiten diona.",
+          "B": "Sinkopearen kausak hiru talde handitan bana daitezke.",
+          "C": "Hipogluzemien kausak kardiakoak dira.",
+          "D": "Sinkope baten kausa hutsala bada, sintoma klinikoak larriak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 20,
+          "reserva": false,
+          "pagina_es": 27
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 9,
+          "reserva": false,
+          "pagina_es": 47
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-21",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 27,
+        "pregunta": "¿Cuál de las siguientes afirmaciones es correcta?",
+        "opciones": {
+          "A": "La maniobra de Heimlich la utilizaremos ante una obstrucción completa de las vías aéreas.",
+          "B": "Hablar mientras comemos previene el atragantamiento.",
+          "C": "La causa más frecuente de atragantamiento en niños y niñas es la comida.",
+          "D": "Nuestra tos no es eficaz para desalojar los cuerpos extraños que se alojan en el árbol respiratorio."
+        }
+      },
+      "eu": {
+        "pagina": 6,
+        "pregunta": "Baieztapen hauetatik, zein da zuzena?",
+        "opciones": {
+          "A": "Heimlich-en maniobra aire-bideak erabat buxatzen direnean erabiliko dugu.",
+          "B": "Jaten dugun bitartean hitz egiteak eztarriko trabamendua eragozten laguntzen du.",
+          "C": "Haurren artean, janaria izan ohi da eztarria trabatzeko arrazoirik ohikoena.",
+          "D": "Gure eztula ez da eraginkorra arnasbideetan dauden gorputz arrotzak kanporatzeko."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 21,
+          "reserva": false,
+          "pagina_es": 27
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 10,
+          "reserva": false,
+          "pagina_es": 47
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-22",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 28,
+        "pregunta": "¿Qué hacer ante una herida leve?",
+        "opciones": {
+          "A": "Antes de actuar nos lavaremos profusamente las manos.",
+          "B": "Limpiaremos la herida con agua y jabón; del centro de la herida hacia los bordes.",
+          "C": "Utilizaremos como antiséptico la povidona yodada (betadine).",
+          "D": "Todas son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 6,
+        "pregunta": "Zer egin zauri arin baten aurrean?",
+        "opciones": {
+          "A": "Ekin aurretik, eskuak ongi garbitu behar ditugu.",
+          "B": "Zauria urez eta xaboiz garbituko dugu, zauriaren erdigunetik ertzetara.",
+          "C": "Antiseptiko gisa pobidona iododuna (betadine) erabiliko dugu.",
+          "D": "Erantzun guztiak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 22,
+          "reserva": false,
+          "pagina_es": 28
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 11,
+          "reserva": false,
+          "pagina_es": 48
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-23",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 28,
+        "pregunta": "El Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, establece sobre la referencia temporal de los documentos administrativos electrónicos (art. 50):",
+        "opciones": {
+          "A": "Todos los documentos administrativos electrónicos deberán llevar asociadas una de las modalidades de referencia temporal previstas.",
+          "B": "Una modalidad de referencia temporal es la marca de tiempo.",
+          "C": "Una modalidad de referencia temporal es el sello electrónico.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 6,
+        "pregunta": "Zer dio martxoaren 30eko 203/2021 Errege Dekretuak (Sektore publikoak bitarteko elektronikoen bidez jarduteko eta funtzionatzeko erregelamendua onartzen duena) administrazio-dokumentu elektronikoen denbora-erreferentziari buruz (50. art.)?",
+        "opciones": {
+          "A": "Administrazio-dokumentu elektroniko guztiek aurreikusitako denbora-erreferentzietako bat izan beharko dute.",
+          "B": "Denbora-erreferentziaren modalitate bat denbora-marka da.",
+          "C": "Denbora-erreferentziaren modalitate bat zigilu elektronikoa da.",
+          "D": "Aurreko erantzunak zuzenak dira"
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 23,
+          "reserva": false,
+          "pagina_es": 28
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 12,
+          "reserva": false,
+          "pagina_es": 48
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-24",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 28,
+        "pregunta": "En cuanto al tiempo de conservación y destrucción de documentos, el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos establece (art. 53):",
+        "opciones": {
+          "A": "Los documentos presentados por el interesado en soporte papel que por cualquier circunstancia no le puedan ser devueltos en el momento de su presentación, una vez digitalizados serán conservados a su disposición durante dos años para que pueda recogerlos, salvo que reglamentariamente la Administración correspondiente establezca un plazo mayor.",
+          "B": "Los documentos presentados por el interesado en soporte papel que por cualquier circunstancia no le puedan ser devueltos en el momento de su presentación, una vez digitalizados serán conservados a su disposición durante seis meses para que pueda recogerlos, salvo que reglamentariamente la Administración correspondiente establezca un plazo mayor.",
+          "C": "Los documentos presentados por el interesado en soporte papel nunca podrán quedar depositados en la administración.",
+          "D": "Los documentos presentados por el interesado en soporte papel deberán ser guardados preventivamente por el interesado durante los seis meses siguientes."
+        }
+      },
+      "eu": {
+        "pagina": 6,
+        "pregunta": "Zer dio martxoaren 30eko 203/2021 Errege Dekretuak (Sektore publikoak bitarteko elektronikoen bidez jarduteko eta funtzionatzeko erregelamendua onartzen duena) dokumentuak gordetzeko denboraz eta dokumentuak suntsitzeaz (53. art.)?",
+        "opciones": {
+          "A": "Interesdunak paperean aurkeztutako dokumentuak, edozein arrazoi dela eta interesdunari itzuli ezin bazaizkio aurkeztu dituen unean, behin digitalizatu ostean bi urtez gordeko dira hark berreskuratu ahal izateko, salbu eta kasuan kasuko administrazioak erregelamendu bidez epe luzeagoa ezartzen badu.",
+          "B": "Interesdunak paperean aurkeztutako dokumentuak, edozein arrazoi dela eta interesdunari itzuli ezin bazaizkio aurkeztu dituen unean, behin digitalizatu ostean sei hilabetez gordeko dira hark berreskuratu ahal izateko, salbu eta kasuan kasuko administrazioak erregelamendu bidez epe luzeagoa ezartzen badu.",
+          "C": "Interesdunak paperean aurkeztutako dokumentuak ezin izango dira inoiz administrazioan gordailutu.",
+          "D": "Interesdunak paperezko euskarrian aurkeztutako dokumentuak interesdunak berak gorde beharko ditu prebentzioz hurrengo sei hilabeteetan."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 24,
+          "reserva": false,
+          "pagina_es": 28
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 13,
+          "reserva": false,
+          "pagina_es": 48
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-25",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 28,
+        "pregunta": "En relación con el principio de “Desarrollo e implicación de las personas”",
+        "opciones": {
+          "A": "Es responsabilidad de la Dirección de las organizaciones el pleno desarrollo del potencial de las personas que trabajan en ella.",
+          "B": "Es responsabilidad de la Dirección de las organizaciones involucrar y hacer partícipes del proyecto de la misma a los clientes.",
+          "C": "Para lograrlo no es necesario establecer o reforzar los mecanismos de comunicación y participación.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 7,
+        "pregunta": "«Pertsonen garapena eta inplikazioa» printzipioa dela eta:",
+        "opciones": {
+          "A": "Antolakundeetako zuzendaritzen erantzukizuna da bertan lan egiten duten pertsonen ahalmena erabat garatzea.",
+          "B": "Antolakundeetako zuzendaritzen erantzukizuna da bezeroak proiektuan inplikatzea eta partaide egitea.",
+          "C": "Hori lortzeko, ez da beharrezkoa komunikazio- eta partaidetza-mekanismoak ezartzea edo indartzea.",
+          "D": "Aurreko erantzunak zuzenak dira"
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 25,
+          "reserva": false,
+          "pagina_es": 28
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 14,
+          "reserva": false,
+          "pagina_es": 48
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-26",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 29,
+        "pregunta": "El Plan Estratégico de Gobernanza e Innovación Pública (PEGIP):",
+        "opciones": {
+          "A": "Se refiere al periodo 2022-2026.",
+          "B": "Suprime “Aurrerabide Kluba”",
+          "C": "Mantiene los compromisos para la implantación progresiva del Modelo de Gestión Pública Avanzada del Gobierno Vasco (MGPAGV).",
+          "D": "Las respuestas anteriores son incorrectas."
+        }
+      },
+      "eu": {
+        "pagina": 7,
+        "pregunta": "PEGIP Gobernantza eta Berrikuntza Publikoko Plan Estrategikoa dela eta:",
+        "opciones": {
+          "A": "2022-2026 aldiari dagokio.",
+          "B": "Kendu egin du «Aurrerabide Kluba».",
+          "C": "Bere horretan eusten die Eusko Jaurlaritzaren Kudeaketa Publiko Aurreratuaren Eredua pixkanaka ezartzeko konpromisoei.",
+          "D": "Aurreko erantzun guztiak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 26,
+          "reserva": false,
+          "pagina_es": 29
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 15,
+          "reserva": false,
+          "pagina_es": 49
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-27",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 29,
+        "pregunta": "Las principales características del Modelo en que se apoya Aurrerabide son:",
+        "opciones": {
+          "A": "Es un modelo dinámico.",
+          "B": "Es un modelo contextualizado.",
+          "C": "Es un Modelo propio.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 7,
+        "pregunta": "Zein dira «Aurrerabide» proiektuak oinarri duen ereduaren ezaugarri nagusiak?",
+        "opciones": {
+          "A": "Eredu dinamikoa da.",
+          "B": "Testuinguruan kokatutako eredua da.",
+          "C": "Eredu propioa da.",
+          "D": "Aurreko erantzunak zuzenak dira"
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 27,
+          "reserva": false,
+          "pagina_es": 29
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 16,
+          "reserva": false,
+          "pagina_es": 49
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-28",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 29,
+        "pregunta": "En el esquema de la comunicación se incluyen los siguientes componentes:",
+        "opciones": {
+          "A": "Receptor.",
+          "B": "Código.",
+          "C": "Mensaje.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 7,
+        "pregunta": "Komunikazio-eskeman osagai hauek aurkituko ditugu:",
+        "opciones": {
+          "A": "Jasotzailea.",
+          "B": "Kodea.",
+          "C": "Mezua",
+          "D": "Aurreko erantzunak zuzenak dira"
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 28,
+          "reserva": false,
+          "pagina_es": 29
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 17,
+          "reserva": false,
+          "pagina_es": 49
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-29",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 29,
+        "pregunta": "Entre las barreras personales a la comunicación se encuentra la siguiente:",
+        "opciones": {
+          "A": "El oído empático.",
+          "B": "La falta de personalidad.",
+          "C": "El estado de ánimo.",
+          "D": "Las percepciones de la actitud."
+        }
+      },
+      "eu": {
+        "pagina": 7,
+        "pregunta": "Komunikazio-oztopo pertsonalen artean, hauetako bat dago:",
+        "opciones": {
+          "A": "Entzute enpatikoa.",
+          "B": "Nortasun-falta.",
+          "C": "Gogo-aldartea.",
+          "D": "Jarreraren pertzepzioak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 29,
+          "reserva": false,
+          "pagina_es": 29
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 18,
+          "reserva": false,
+          "pagina_es": 49
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-30",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 29,
+        "pregunta": "La comunicación electrónica supone:",
+        "opciones": {
+          "A": "Una nueva forma de comunicación.",
+          "B": "Una nueva forma de leer.",
+          "C": "Una nueva forma de redactar.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 7,
+        "pregunta": "Komunikazio elektronikoa dela eta:",
+        "opciones": {
+          "A": "Komunikatzeko modu berri bat da.",
+          "B": "Irakurtzeko modu berri bat.",
+          "C": "Idazteko modu berri bat.",
+          "D": "Aurreko erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 30,
+          "reserva": false,
+          "pagina_es": 29
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 19,
+          "reserva": false,
+          "pagina_es": 49
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-31",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 29,
+        "pregunta": "¿Cómo debemos actuar en la fase o momento de acogida de la atención presencial?",
+        "opciones": {
+          "A": "Debemos tratar de generar sensaciones positivas desde el primer momento, ya que la primera impresión es fundamental para el posterior desarrollo de la comunicación.",
+          "B": "Es importante mostrarse accesibles.",
+          "C": "Cuando veamos usuarios desorientados, dubitativos o expectantes, debemos ofrecer ayuda e interesarnos.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 8,
+        "pregunta": "Nola jokatu behar dugu aurrez aurreko arretaren harrera-fasean edo unean?",
+        "opciones": {
+          "A": "Hasiera-hasieratik sentsazio positiboak sortzen saiatu behar dugu, lehen inpresioa funtsezkoa baita komunikazioa mamitzeko.",
+          "B": "Garrantzitsua da abegitsu jokatzea.",
+          "C": "Erabiltzaile desorientatuak, zalantzatiak edo zain daudenak ikusten ditugunean, laguntza eman behar dugu, interesa agertu.",
+          "D": "Aurreko erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 31,
+          "reserva": false,
+          "pagina_es": 29
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 20,
+          "reserva": false,
+          "pagina_es": 49
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-32",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 30,
+        "pregunta": "En cuanto a las transferencias de llamadas telefónicas:",
+        "opciones": {
+          "A": "Puede ocurrir tal situación cuando el interlocutor solicite información que nosotros no podemos proporcionarle.",
+          "B": "Al transferir llamadas a otros, no se les deberá decir quién llama y para qué, ya que todo ello no es de nuestra incumbencia.",
+          "C": "Si el destinatario de la llamada está ocupado, colgaremos.",
+          "D": "Nunca debemos transferir llamadas."
+        }
+      },
+      "eu": {
+        "pagina": 8,
+        "pregunta": "Telefono-deien transferentziak direla eta:",
+        "opciones": {
+          "A": "Egoera hori gerta daiteke solaskideak guk eman ezin diogun informazioa eskatzen duenean.",
+          "B": "Beste batzuei deiak transferitzean, ez zaie esan beharko nork eta zertarako deitzen duen, hori guztia ez baita gure ardura.",
+          "C": "Deiaren hartzailea lanpetuta badago, zintzilikatu egingo dugu.",
+          "D": "Ez dugu inoiz deirik transferitu behar."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 32,
+          "reserva": false,
+          "pagina_es": 30
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 21,
+          "reserva": false,
+          "pagina_es": 50
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-33",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 30,
+        "pregunta": "Las instrucciones y ordenes de servicio:",
+        "opciones": {
+          "A": "Son normas jurídicas.",
+          "B": "Son reglamentos.",
+          "C": "No son normas jurídicas.",
+          "D": "Son fuente de derecho."
+        }
+      },
+      "eu": {
+        "pagina": 8,
+        "pregunta": "Zer dira jarraibideak eta zerbitzu-aginduak?",
+        "opciones": {
+          "A": "Arau juridikoak dira.",
+          "B": "Erregelamenduak dira.",
+          "C": "Ez dira arau juridikoak.",
+          "D": "Zuzenbide-iturria dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 33,
+          "reserva": false,
+          "pagina_es": 30
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 22,
+          "reserva": false,
+          "pagina_es": 50
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-34",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 30,
+        "pregunta": "La avocación de competencias supone:",
+        "opciones": {
+          "A": "Que el órgano superior ejerce las competencias de uno inferior.",
+          "B": "Que un órgano inferior ejerce las competencias de uno superior.",
+          "C": "Que un órgano superior ejerce en un caso concreto una competencia atribuida a uno inferior.",
+          "D": "Que se encomienda a otro órgano la ejecución material de una competencia."
+        }
+      },
+      "eu": {
+        "pagina": 8,
+        "pregunta": "Zer esan nahi du eskumenen abokazioak?",
+        "opciones": {
+          "A": "Goragoko organoak beheragoko organo baten eskumenak baliatzen dituela.",
+          "B": "Beheragoko organo batek goragoko organo baten eskumenak baliatzen dituela.",
+          "C": "Goragoko organo batek, kasu jakin batean, beheragoko organo bati esleitutako eskumen bat baliatzen duela.",
+          "D": "Beste organo baten esku uzten dela eskumen baten betearazpen materiala."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 34,
+          "reserva": false,
+          "pagina_es": 30
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 23,
+          "reserva": false,
+          "pagina_es": 50
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-35",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 30,
+        "pregunta": "Al secretario de un órgano colegiado le compete:",
+        "opciones": {
+          "A": "Levantar acta de las sesiones.",
+          "B": "Aprobar las delegaciones de competencias.",
+          "C": "Autorizar avocaciones.",
+          "D": "Delegar la firma del órgano."
+        }
+      },
+      "eu": {
+        "pagina": 8,
+        "pregunta": "Zein eginkizun du kide anitzeko organo baten idazkariak?",
+        "opciones": {
+          "A": "Bilkuren aktak egitea.",
+          "B": "Eskumenen eskuordetzeak onartzea.",
+          "C": "Abokazioei baimena ematea.",
+          "D": "Organoaren sinadura delegatzea."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 35,
+          "reserva": false,
+          "pagina_es": 30
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 24,
+          "reserva": false,
+          "pagina_es": 50
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-36",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 30,
+        "pregunta": "Los extranjeros (no miembros de la UE) residentes:",
+        "opciones": {
+          "A": "Pueden ser funcionarios de carrera previa solicitud.",
+          "B": "Pueden ser funcionarios de carrera tras la superación de la correspondiente oposición.",
+          "C": "No pueden ser personal laboral.",
+          "D": "Pueden ser personal laboral."
+        }
+      },
+      "eu": {
+        "pagina": 9,
+        "pregunta": "Atzerritar egoiliarrak (EBko kide ez direnak) direla eta:",
+        "opciones": {
+          "A": "Karrerako funtzionario izan daitezke, aldez aurretik eskatuz gero.",
+          "B": "Karrerako funtzionario izan daitezke, dagokien oposizioa gainditu ondoren.",
+          "C": "Ezin dira lan-kontratuko langileak izan.",
+          "D": "Lan-kontratuko langileak izan daitezke."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 36,
+          "reserva": false,
+          "pagina_es": 30
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 25,
+          "reserva": false,
+          "pagina_es": 50
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-37",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 30,
+        "pregunta": "Una vez cumplidos los 18 años:",
+        "opciones": {
+          "A": "La persona adquiere la plenitud de sus derechos políticos.",
+          "B": "La persona está obligada a obtener el DNI.",
+          "C": "La persona puede acceder a la función pública.",
+          "D": "Todas las respuestas son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 9,
+        "pregunta": "Behin 18 urte betez gero:",
+        "opciones": {
+          "A": "Pertsonak bere eskubide politiko guztiak bereganatzen ditu.",
+          "B": "Pertsona behartuta dago NANa lortzera.",
+          "C": "Pertsona funtzio publikoan sar daiteke.",
+          "D": "Erantzun guztiak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 37,
+          "reserva": false,
+          "pagina_es": 30
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 26,
+          "reserva": false,
+          "pagina_es": 50
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-38",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 31,
+        "pregunta": "Ser titular de un interés legítimo:",
+        "opciones": {
+          "A": "Supone una posición de poder frente a otro sujeto.",
+          "B": "Supone la posibilidad de exigir su cumplimiento a otro sujeto.",
+          "C": "Garantiza el poder reaccionar frente a la actuación administrativa.",
+          "D": "Es algo que corresponde a toda la ciudadanía."
+        }
+      },
+      "eu": {
+        "pagina": 9,
+        "pregunta": "Zer dakar interes legitimo baten titularra izateak?",
+        "opciones": {
+          "A": "Beste subjektu baten aurrean botere-egoeran izatea.",
+          "B": "Beste subjektu bati interes hori bete dezan exijitzeko aukera ematen du.",
+          "C": "Administrazioaren jardunaren aurrean erreakzionatzeko ahalmena bermatzen du.",
+          "D": "Herritar guztiei dagokien elementua da."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 38,
+          "reserva": false,
+          "pagina_es": 31
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 27,
+          "reserva": false,
+          "pagina_es": 51
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-39",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 31,
+        "pregunta": "La rectificación de errores materiales:",
+        "opciones": {
+          "A": "Solo puede ejercitarse de oficio.",
+          "B": "Ha de ejercitarse en el plazo máximo de 4 años.",
+          "C": "No requiere audiencia del interesado.",
+          "D": "Puede iniciarse de oficio o a instancia de interesado."
+        }
+      },
+      "eu": {
+        "pagina": 9,
+        "pregunta": "Akats materialen zuzenketa dela eta:",
+        "opciones": {
+          "A": "Ofizioz baino ezin da egin.",
+          "B": "Gehienez ere 4 urteko epean egin behar da.",
+          "C": "Ez da beharrezkoa interesdunari entzunaldia ematea.",
+          "D": "Ofizioz edo interesdunak eskatuta hasi daiteke."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 39,
+          "reserva": false,
+          "pagina_es": 31
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 28,
+          "reserva": false,
+          "pagina_es": 51
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-40",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 31,
+        "pregunta": "La resolución de recursos administrativos:",
+        "opciones": {
+          "A": "No puede delegarse al órgano que dictó el acto impugnado.",
+          "B": "Puede delegarse al órgano que dicto el acto con autorización del superior.",
+          "C": "Ha de hacerse por el superior de quien dictó el acto en todo caso.",
+          "D": "Ninguna de las respuestas es correcta."
+        }
+      },
+      "eu": {
+        "pagina": 9,
+        "pregunta": "Administrazio-errekurtsoen ebazpena dela eta:",
+        "opciones": {
+          "A": "Eskumen hori ezin zaio delegatu aurkaratzen den egintza eman zuen organoari.",
+          "B": "Egintza eman duen organoari delegatu dakioke, goragoko organoaren baimenarekin.",
+          "C": "Egintza eman zuenaren goragoko organoak ebatzi behar du beti.",
+          "D": "Erantzun guztiak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 40,
+          "reserva": false,
+          "pagina_es": 31
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 29,
+          "reserva": false,
+          "pagina_es": 51
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-41",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 31,
+        "pregunta": "La Ley 7/1981, de 30 de junio, sobre Ley de Gobierno:",
+        "opciones": {
+          "A": "Esta ley está dedicada en su totalidad a la figura del o la Lehendakari de Euskadi.",
+          "B": "Según esta ley, las ausencias temporales del o la Lehendakari superiores a tres días precisarán de la previa autorización del Parlamento.",
+          "C": "Según esta ley, el o la Lehendakari define el Programa de Gobierno, designa y separa a los Consejeros y Consejeras, y dicta decretos que crean o extinguen los Departamentos del Gobierno Vasco.",
+          "D": "Las respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 10,
+        "pregunta": "7/1981 Legea, ekainaren 30ekoa, Jaurlaritzari buruzkoa:",
+        "opciones": {
+          "A": "Lege hau Euskadiko lehendakariari eskainita dago oso-osorik.",
+          "B": "Lege honen arabera, lehendakariak hiru egun baino gehiago kanpoan egon behar badu, Legebiltzarrak baimena eman beharko dio aldez aurretik.",
+          "C": "Lege honen arabera, lehendakariak Gobernu Programa definitzen du, sailburuak izendatu eta kargutik kentzen ditu, eta Eusko Jaurlaritzako sailak sortu edo desegiteko dekretuak ematen ditu.",
+          "D": "Aurreko erantzunak zuzenak dira"
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 41,
+          "reserva": true,
+          "pagina_es": 31
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 41,
+          "reserva": true,
+          "pagina_es": 53
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-42",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 31,
+        "pregunta": "¿Quién puede ser encargado del tratamiento o encargado de la protección de datos de carácter personal?",
+        "opciones": {
+          "A": "Personas físicas y jurídicas.",
+          "B": "Autoridades públicas.",
+          "C": "Servicios u otros organismos.",
+          "D": "Las tres respuestas anteriores son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 10,
+        "pregunta": "Nor izan daiteke datu pertsonalen tratamenduaren edo babesaren eragilea?",
+        "opciones": {
+          "A": "Pertsona fisikoak eta juridikoak.",
+          "B": "Agintaritza publikoak.",
+          "C": "Zerbitzuak edo beste organismo batzuk.",
+          "D": "Aurreko hiru erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 42,
+          "reserva": true,
+          "pagina_es": 31
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 42,
+          "reserva": true,
+          "pagina_es": 54
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-43",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 32,
+        "pregunta": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Pública (art. 70.4) aquella información que tenga la condición de información auxiliar o de apoyo:",
+        "opciones": {
+          "A": "No formará parte del expediente.",
+          "B": "Se incluyen en ese concepto, entre otros, las notas, borradores, opiniones y resúmenes.",
+          "C": "Las respuestas a) y b) son correctas.",
+          "D": "Las respuestas a) y b) son incorrectas."
+        }
+      },
+      "eu": {
+        "pagina": 10,
+        "pregunta": "Zer dio urriaren 1eko 39/2015 Legeak (Administrazio Publikoen Administrazio Prozedura Erkidearena) informazio osagarri edo lagungarriaz (70.4 art.)?",
+        "opciones": {
+          "A": "Ez da administrazio-espedientearen parte izango.",
+          "B": "Kontzeptu horretan sartzen dira, besteak beste, oharrak, zirriborroak, iritziak eta laburpenak.",
+          "C": "Aurreko a) eta b) erantzunak zuzenak dira.",
+          "D": "Aurreko a) eta b) erantzunak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 43,
+          "reserva": true,
+          "pagina_es": 32
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 43,
+          "reserva": true,
+          "pagina_es": 54
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-44",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 32,
+        "pregunta": "Las leyes son controladas por el Tribunal Constitucional:",
+        "opciones": {
+          "A": "Solo si tienen carácter estatal.",
+          "B": "Solo si tienen carácter estatal y local.",
+          "C": "Solo si tienen carácter autonómico.",
+          "D": "Tanto si tienen carácter estatal como autonómico."
+        }
+      },
+      "eu": {
+        "pagina": 10,
+        "pregunta": "Zein kasutan kontrolatzen ditu legeak Konstituzio Auzitegiak?",
+        "opciones": {
+          "A": "Estatukoak badira bakarrik.",
+          "B": "Estatukoak eta tokikoak badira bakarrik.",
+          "C": "Autonomikoak badira bakarrik.",
+          "D": "Estatukoak zein autonomikoak badira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 44,
+          "reserva": true,
+          "pagina_es": 32
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 44,
+          "reserva": true,
+          "pagina_es": 54
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-A-45",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 32,
+        "pregunta": "Si el interesado omite algún requisito al interponer recurso administrativo:",
+        "opciones": {
+          "A": "La Administración ha de inadmitirlo.",
+          "B": "La Administración le requiere para que lo subsane en el plazo de 10 días.",
+          "C": "La Administración ha de desestimarlo.",
+          "D": "La Administración ha de suplirlo."
+        }
+      },
+      "eu": {
+        "pagina": 11,
+        "pregunta": "Interesdunak eskakizunen bat betetzen ez badu administrazio-errekurtsoa jartzean:",
+        "opciones": {
+          "A": "Administrazioak ez du onartu behar.",
+          "B": "Administrazioak errekerimendua egingo dio, 10 eguneko epean akatsa zuzentzeko.",
+          "C": "Administrazioak ezetsi egin behar du.",
+          "D": "Administrazioak beste bat jarri behar du haren ordez."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "A",
+          "numero": 45,
+          "reserva": true,
+          "pagina_es": 32
+        },
+        {
+          "modelo": "B",
+          "parte": "A",
+          "numero": 45,
+          "reserva": true,
+          "pagina_es": 54
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-01",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 32,
+        "pregunta": "Está usted realizando la instrucción de un procedimiento en su área de actuación. ¿Cuándo corresponde la petición de informes según la Ley 39/2015?",
+        "opciones": {
+          "A": "Solo cuando hay una norma que lo exija, indicando la norma.",
+          "B": "Siempre que así lo decida la o el superior jerárquico.",
+          "C": "Se solicitará si así lo exige una norma, y asimismo cuando así venga establecido en por las normas de funcionamiento del Departamento, indicando los puntos acerca los que se quiere que verse.",
+          "D": "Se solicitará, si así lo exige una norma y asimismo cuando se entiendan necesarios para resolver."
+        }
+      },
+      "eu": {
+        "pagina": 11,
+        "pregunta": "Prozedura baten instrukzioa egiten ari zara zure jarduketa-arloan. Noiz eskatu behar dira txostenak, 39/2015 Legearen arabera?",
+        "opciones": {
+          "A": "Arau batek hala eskatzen duenean bakarrik. Araua adierazi egingo da",
+          "B": "Hierarkian goragokoak hala erabakitzen duen guztietan.",
+          "C": "Arau batek hala eskatzen duenean, baita sailaren funtzionamendu-arauetan ezarrita badago ere. Txostena zer punturi buruzkoa izatea nahi den adieraziko da.",
+          "D": "Arau batek hala eskatzen duenean, baita ebazteko beharrezkotzat irizten direnean ere."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 1,
+          "reserva": false,
+          "pagina_es": 32
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 1,
+          "reserva": false,
+          "pagina_es": 60
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-02",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 32,
+        "pregunta": "Si Javier es abogado (actividad que requiere colegiación) y decide presentar una solicitud de beca para estudios de su hija en un procedimiento telemático, ¿cómo tendría que relacionarse con la Administración?",
+        "opciones": {
+          "A": "Personalmente.",
+          "B": "Telemáticamente.",
+          "C": "Tanto personal como telemáticamente.",
+          "D": "En función de quien haga la convocatoria."
+        }
+      },
+      "eu": {
+        "pagina": 11,
+        "pregunta": "Javier abokatua da (jarduera horrek elkargokide izatea eskatzen du) eta alabaren ikasketetarako beka-eskabide bat prozedura telematiko bidez aurkeztea erabakiz gero, nola jarri beharko luke harremanetan administrazioarekin?",
+        "opciones": {
+          "A": "Pertsonalki.",
+          "B": "Telematikoki.",
+          "C": "Pertsonalki nahiz telematikoki.",
+          "D": "Deialdia nork egiten duen, haren arabera."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 2,
+          "reserva": false,
+          "pagina_es": 32
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 2,
+          "reserva": false,
+          "pagina_es": 61
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-03",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 33,
+        "pregunta": "A Arantxa le han requerido las escrituras originales de su vivienda desde la Diputación Foral de Gipuzkoa. Acude a las oficinas de Zuzenean dónde registran su solicitud, digitalizan sus escrituras y emiten una copia auténtica de las mismas que adjuntan a su solicitud, que remiten a la Diputación Foral. Señala la respuesta incorrecta",
+        "opciones": {
+          "A": "La Diputación rechazará la documentación enviada ya que para entender una copia como auténtica es en el Registro de la Diputación donde han de cotejar el documento original.",
+          "B": "La copia auténtica de las escrituras tiene la misma validez y eficacia que el documento original.",
+          "C": "Zuzenean tiene la obligación de expedir copias auténticas electrónicas de cualquier documento en papel que presente Arantxa y que se vaya a incorporar a un expediente administrativo.",
+          "D": "Para que una copia se entienda como auténtica requerirá que el documento haya sido digitalizado y deberá incluir los metadatos que acrediten su condición de copia y que se visualicen al consultar el documento."
+        }
+      },
+      "eu": {
+        "pagina": 11,
+        "pregunta": "Arantxari bere etxebizitzaren jatorrizko eskriturak eskatu dizkiote Gipuzkoako Foru Aldunditik. Zuzeneaneko bulegoetara joan da. Han, eskaera erregistratu dute, eskriturak digitalizatu eta haien kopia autentikoa egin, eskaerari erantsi eta Foru Aldundira bidali. Adierazi zein den erantzun okerra.",
+        "opciones": {
+          "A": "Aldundiak atzera botako du bidalitako dokumentazioa; izan ere, kopia bat autentikotzat jotzeko, aldundiaren erregistroan erkatu behar da jatorrizko dokumentua.",
+          "B": "Eskrituren kopia autentikoak jatorrizko dokumentuaren baliozkotasun eta efikazia bera du.",
+          "C": "Zuzenean behartuta dago kopia autentiko elektronikoak ateratzera Arantxak aurkezten duen eta administrazio-espediente batean sartu behar den edozein dokumentutatik.",
+          "D": "Kopia bat autentikotzat jotzeko, dokumentua digitalizatu egin beharko da, eta kopiak berarekin eraman beharko ditu kopia dela egiaztatzen duten metadatuak; dokumentua kontsultatzean bistaratuko dira metadatuak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 3,
+          "reserva": false,
+          "pagina_es": 33
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 3,
+          "reserva": false,
+          "pagina_es": 61
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-04",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 33,
+        "pregunta": "En la unidad en la que usted está trabajando hace tres años que no se ha realizado reconocimiento médico. Según la Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales",
+        "opciones": {
+          "A": "La Administración tiene la obligación de vigilar periódicamente la salud de su personal en función de los riesgos a los que estén sometidos los trabajadores.",
+          "B": "La Ley establece la periodicidad de la vigilancia de la salud del personal empleado en función de los sectores empresariales y productivos.",
+          "C": "La Administración tiene la obligación de realizar un reconocimiento médico de su personal una vez al año.",
+          "D": "Las obligaciones en materia de vigilancia de la salud variarán en función del número de personas trabajadoras."
+        }
+      },
+      "eu": {
+        "pagina": 12,
+        "pregunta": "Lan egiten duzun unitatean hiru urte dira mediku-azterketarik ez dela egin. Lan-arriskuen prebentzioari buruzko azaroaren 8ko 31/1995 Legearen arabera:",
+        "opciones": {
+          "A": "Administrazioak bere langileen osasuna zaindu beharko du aldian-aldian, lanari datxezkion arriskuak aintzat hartuta.",
+          "B": "Legeak enplegatuen osasunaren zaintzaren aldizkakotasuna ezartzen du, enpresa- eta produkzio- sektoreen arabera.",
+          "C": "Administrazioak urtean behin egin behar die mediku-azterketa bere langileei.",
+          "D": "Osasuna zaintzeko betebeharrak langile-kopuruaren arabera aldatuko dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 4,
+          "reserva": false,
+          "pagina_es": 33
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 4,
+          "reserva": false,
+          "pagina_es": 61
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-05",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 33,
+        "pregunta": "En el ejercicio 2022 se han convocado oposiciones para la Administración General de la Comunidad Autónoma del País Vasco y sus Organismos Autónomos. Para inscribirse en dicha convocatoria, las personas interesadas deberán presentar una solicitud y abonar el importe correspondiente según la categoría profesional. Ese importe que se debe abonar tiene concepto de:",
+        "opciones": {
+          "A": "Impuesto.",
+          "B": "Tasa.",
+          "C": "Precio público.",
+          "D": "Precio privado."
+        }
+      },
+      "eu": {
+        "pagina": 12,
+        "pregunta": "2022. urtean Euskal Autonomia Erkidegoko Administrazio Orokorrerako eta haren erakunde autonomoetarako oposizioak deitu dira. Deialdi horretan izena emateko, interesdunek eskaera aurkeztu eta lanbide-kategoriaren arabera dagokion zenbatekoa ordaindu beharko dute. Adierazi ordaindu beharreko zenbateko horren kontzeptua:",
+        "opciones": {
+          "A": "Zerga.",
+          "B": "Tasa.",
+          "C": "Prezio publikoa.",
+          "D": "Prezio pribatua."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 5,
+          "reserva": false,
+          "pagina_es": 33
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 5,
+          "reserva": false,
+          "pagina_es": 61
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-06",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 33,
+        "pregunta": "El derecho de la Administración para exigir el pago de las deudas tributarias liquidadas y autoliquidadas prescribirá a los:",
+        "opciones": {
+          "A": "4 años.",
+          "B": "5 años.",
+          "C": "6 años.",
+          "D": "No prescriben, porque ya están liquidadas."
+        }
+      },
+      "eu": {
+        "pagina": 12,
+        "pregunta": "Noiz preskribatzen du likidatutako eta autolikidatutako zerga-zorren ordainketa eskatzeko administrazioak duen eskubideak?",
+        "opciones": {
+          "A": "4 urtera.",
+          "B": "5 urtera.",
+          "C": "6 urtera.",
+          "D": "Ez du preskribatzen, likidatuta baitaude."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 6,
+          "reserva": false,
+          "pagina_es": 33
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 6,
+          "reserva": false,
+          "pagina_es": 61
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-07",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 34,
+        "pregunta": "Esta usted tramitando un proyecto de ley de carácter sancionador. Indique cuál de estas respuestas es incorrecta con respecto al principio de proporcionalidad de la potestad sancionadora de la Administración",
+        "opciones": {
+          "A": "El establecimiento de sanciones pecuniarias deberá prever que la comisión de las infracciones tipificadas no resulte más beneficioso para el infractor que el cumplimiento de las normas infringidas.",
+          "B": "Las normas definidoras de infracciones y sanciones no serán susceptibles de aplicación analógica.",
+          "C": "la imposición de sanciones por las Administraciones Públicas se deberá observar la debida idoneidad y necesidad de la sanción a imponer y su adecuación a la gravedad del hecho constitutivo de la infracción.",
+          "D": "Las sanciones administrativas en ningún caso podrán implicar privación de libertad."
+        }
+      },
+      "eu": {
+        "pagina": 12,
+        "pregunta": "Zehapen-izaera duen lege-proiektu bat ari zara izapidetzen. Administrazioaren zehatzeko ahalaren proportzionaltasun-printzipioari dagokionez, erantzun hauetatik zein da okerra?",
+        "opciones": {
+          "A": "Diruzko zehapenak ezartzerakoan, aurreikusi egin behar da arau-hausleari ez dakiola onuragarriago gerta tipifikatutako arau-hausteak egitea hautsitako arauak betetzea baino.",
+          "B": "Arau-hausteak eta zehapenak definitzen dituzten arauak ezin dira analogiaz aplikatu.",
+          "C": "Administrazio publikoek zehapenak jartzerakoan, begiratu egin beharko da ezarri beharreko zehapenaren egokitasuna eta premia, bai eta arau-haustetzat jotako egitatearen astuntasunarekiko egokitasuna ere.",
+          "D": "Administrazio-zehapenek ez dute inola ere ekarriko askatasun-gabetzea."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 7,
+          "reserva": false,
+          "pagina_es": 34
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 7,
+          "reserva": false,
+          "pagina_es": 62
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-08",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 34,
+        "pregunta": "Se desea conceder una subvención directa a la Cruz Roja, por razones de interés público, social y humanitario. Tal subvención,",
+        "opciones": {
+          "A": "Será competencia del Gobierno a propuesta del Consejero del Departamento interesado.",
+          "B": "Será competencia del Gobierno a propuesta del Consejero del Departamento de Economía y Hacienda.",
+          "C": "Tendrá carácter general siempre que ese acredite mediante justificación razonada y memoria documental de las razones de interés público, social, económico o humanitario que la justifiquen.",
+          "D": "Tendrá carácter excepcional y al ser una entidad declarada de utilidad pública, no será precisa justificación razonada y memoria documental de las razones de interés público, social, económico o humanitario que la justifiquen."
+        }
+      },
+      "eu": {
+        "pagina": 12,
+        "pregunta": "Gurutze Gorriari zuzeneko dirulaguntza bat eman nahi zaio, interes publiko, sozial eta humanitarioko arrazoiengatik. Dirulaguntza hori:",
+        "opciones": {
+          "A": "Jaurlaritzaren eskumena izango da, interesa duen saileko sailburuak proposatuta.",
+          "B": "Jaurlaritzaren eskumena izango da, Ekonomia eta Ogasuneko sailburuak proposatuta.",
+          "C": "Orokorra izango da, baldin eta hura justifikatzen duten interes publiko, sozial, ekonomiko edo humanitarioko arrazoiak egiaztatzen badira, justifikazio arrazoituaren eta dokumentu-memoriaren bidez.",
+          "D": "Salbuespenezkoa izango da, eta onura publikoko deklaratutako erakundea denez, ez da beharrezkoa izango hura justifikatzen duten interes publiko, sozial, ekonomiko edo humanitarioko arrazoien justifikazio arrazoitua eta dokumentu-memoria."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 8,
+          "reserva": false,
+          "pagina_es": 34
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 8,
+          "reserva": false,
+          "pagina_es": 62
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-09",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 34,
+        "pregunta": "Se ha recibido una consulta de una ciudadana que quiere informarse sobre si se pueden suprimir sus datos personales del Boletín Oficial del País Vasco y, si es posible, cómo solicitarlo. La respuesta que le debemos dar es la siguiente:",
+        "opciones": {
+          "A": "Que la información referida a datos personales, divulgada en el Boletín Oficial, no puede eliminarse. Podrá instarse la supresión de los vínculos de internet que llevan a esa información al introducir su nombre y apellidos, que se estimará en todo caso.",
+          "B": "Que la información referida a datos personales, divulgada en el Boletín Oficial, no puede eliminarse. Podrá instar a la supresión de los vínculos de internet que llevan a esa información, al introducir su nombre y apellidos, que se estimará o no, según las circunstancias.",
+          "C": "Que la información referida a datos personales, divulgada en el Boletín Oficial, no puede eliminarse, ya que cumple con la función de comunicar información necesaria en el cumplimiento de una obligación legal o en un trámite de interés público.",
+          "D": "Que la información referida a datos personales, divulgada en el Boletín Oficial, puede eliminarse, tanto del Boletín Oficial como de Internet, porque la ciudadanía está ampara por el derecho al olvido."
+        }
+      },
+      "eu": {
+        "pagina": 13,
+        "pregunta": "Herritar baten kontsulta jaso da. Euskal Herriko Agintaritzaren Aldizkaritik bere datu pertsonalak ezaba daitezkeen jakin nahi du, eta, ezaba badaitezke, horretarako eskaera nola egin behar duen Erantzun hau eman behar diogu:",
+        "opciones": {
+          "A": "Datu pertsonalei buruzko informazioa, aldizkari ofizialean zabaldutakoa, ezin da ezabatu. Izen- abizenak sartzean informazio horretara daramaten Interneteko estekak ezaba daitezela eskatu ahal izango du, eta eskaera baietsi egingo da beti.",
+          "B": "Datu pertsonalei buruzko informazioa, aldizkari ofizialean zabaldutakoa, ezin da ezabatu. Informazio horretara daramaten Interneteko estekak ezaba daitezela eskatu ahal izango du, eta eskaera baietsi egingo da, edo ez, inguruabarren arabera.",
+          "C": "Datu pertsonalei buruzko informazioa, aldizkari ofizialean zabaldutakoa, ezin da ezabatu, legezko betebehar bat edo interes publikoko izapide bat betetzeko beharrezkoa den informazioa jakinarazteko funtzioa betetzen baitu.",
+          "D": "Datu pertsonalei buruzko informazioa, aldizkari ofizialean zabaldutakoa, ezabatu daiteke, bai aldizkari ofizialetik, bai Internetetik, herritarrek ahaztuak izateko eskubidea baitute."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 9,
+          "reserva": false,
+          "pagina_es": 34
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 9,
+          "reserva": false,
+          "pagina_es": 62
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-10",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 35,
+        "pregunta": "Ha recibido usted una denuncia de una persona particular porque las personas usuarias de los pantanales del puerto deportivo no están respetando las normas de concesión de uso de plazas de amarre del puerto. Inicia usted las actuaciones para determinar los hechos objeto de denuncia y la persona denunciante le solicita que le remita las actuaciones en su calidad de persona interesada en el procedimiento. Señale la respuesta correcta:",
+        "opciones": {
+          "A": "La persona denunciante ostenta la calidad de persona interesada en el procedimiento sancionador, porque así se lo reconoce la ley 39/2015 LPAC.",
+          "B": "La persona denunciante ostenta la calidad de persona interesada en el procedimiento sancionador, porque así se lo reconoce la Ley 2/1998, de 20 de febrero, de la potestad sancionadora de las Administraciones Públicas de la CAPV.",
+          "C": "La persona denunciante no ostenta la calidad de persona interesada, porque así lo determina la Ley 39/2015 LPAC.",
+          "D": "La persona denunciante no ostenta la calidad de persona interesada, en el procedimiento sancionador, porque así lo determina la Ley 2/1998, de 20 de febrero, de la potestad sancionadora de las Administraciones Públicas de la CAPV."
+        }
+      },
+      "eu": {
+        "pagina": 13,
+        "pregunta": "Partikular baten salaketa jaso duzu, kirol-portuko pantalanen erabiltzaileek ez dituztelako errespetatzen portuko amarralekuak erabiltzeko emakida-arauak. Salatutako gertaerak zehazteko jarduerak hasten dituzu eta salatzaileak eskatzen dizu, prozeduran interesdun den aldetik, jarduketak bidal diezazkiozula. Adierazi zein den erantzun zuzena:",
+        "opciones": {
+          "A": "Salatzailea interesduna da zehapen-prozeduran, hala aitortzen baitio 39/2015 APEL Legeak.",
+          "B": "Salatzailea interesduna da zehapen-prozeduran, hala aitortzen baitio Euskal Autonomia Erkidegoko Herri Administrazioen zigortzeko ahalmenari buruzko otsailaren 20ko 2/1998 Legeak.",
+          "C": "Salatzailea ez da interesduna zehapen-prozeduran, hala xedatzen baitu 39/2015 APEL Legeak.",
+          "D": "Salatzailea ez da interesduna zehapen-prozeduran, hala xedatzen baitu Euskal Autonomia Erkidegoko Herri Administrazioen zigortzeko ahalmenari buruzko otsailaren 20ko 2/1998 Legeak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 10,
+          "reserva": false,
+          "pagina_es": 35
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 10,
+          "reserva": false,
+          "pagina_es": 63
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-11",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 35,
+        "pregunta": "Se va a celebrar un contrato menor para el mantenimiento de una máquina elevadora. Este tipo de contratos:",
+        "opciones": {
+          "A": "No podrán tener una duración superior a un año ni ser objeto de prórroga.",
+          "B": "No podrán tener una duración superior a dos años ni ser objeto de prórroga.",
+          "C": "No podrán tener una duración superior a dos años, incluido el periodo de prórroga.",
+          "D": "No podrán tener una duración superior a un año, incluida la prórroga."
+        }
+      },
+      "eu": {
+        "pagina": 13,
+        "pregunta": "Kontratu txiki bat egingo da makina jasotzaile bat mantentzeko. Horrelako kontratuek:",
+        "opciones": {
+          "A": "Ezin dute iraun urtebete baino gehiago, eta luzatu ere ezin dira egin.",
+          "B": "Ezin dute iraun bi urte baino gehiago, eta luzatu ere ezin dira egin.",
+          "C": "Ezin dute iraun bi urte baino gehiago, luzapen-aldia barne.",
+          "D": "Ezin dute iraun urtebete baino gehiago, luzapena barne."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 11,
+          "reserva": false,
+          "pagina_es": 35
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 11,
+          "reserva": false,
+          "pagina_es": 63
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-12",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 35,
+        "pregunta": "Está usted preparando la documentación para un expediente de contratación en un procedimiento abierto. La reserva de crédito para el expediente requiere de control interventor, que en este caso le corresponderá la siguiente modalidad de control:",
+        "opciones": {
+          "A": "El control económico-financiero y de gestión.",
+          "B": "El control económico-fiscal.",
+          "C": "El control económico-normativo.",
+          "D": "El control económico-administrativo."
+        }
+      },
+      "eu": {
+        "pagina": 13,
+        "pregunta": "Prozedura ireki batean kontratazio-espediente baterako dokumentazioa ari zara prestatzen. Espedienterako kreditu-erreserbak kontrol kontu-hartzailea eskatzen du. Kasu honetan, kontrol-modalitate hau dagokio:",
+        "opciones": {
+          "A": "Kontrol ekonomiko-finantzarioa eta kudeaketakoa.",
+          "B": "Kontrol ekonomiko-fiskala.",
+          "C": "Kontrol ekonomiko-normatiboa.",
+          "D": "Kontrol ekonomiko-administratiboa."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 12,
+          "reserva": false,
+          "pagina_es": 35
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 12,
+          "reserva": false,
+          "pagina_es": 63
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-13",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 35,
+        "pregunta": "El Departamento de Educación va a adquirir unos vehículos para que el alumnado de una de sus escuelas agrarias pueda desplazarse por los terrenos del centro donde hacen las prácticas, por un valor estimado de 100.000 euros y con el precio como único criterio de adjudicación. Los órganos de contratación han acordado la utilización del procedimiento abierto simplificado, ¿es correcta la elección de este tipo de procedimiento?",
+        "opciones": {
+          "A": "Sí, ya que este tipo de procedimiento exige que su valor estimado sea inferior a 140.000 euros.",
+          "B": "Sí, ya que entre los criterios de adjudicación previstos en el pliego no hay ninguno evaluable mediante juicio de valor.",
+          "C": "No, ya que este tipo de procedimiento exige que su valor estimado sea igual o superior a 140.000 euros.",
+          "D": "La a y la b son correctas."
+        }
+      },
+      "eu": {
+        "pagina": 14,
+        "pregunta": "Hezkuntza Sailak ibilgailu batzuk erosiko ditu bere nekazaritza-eskola bateko ikasleak praktikak egiten ari diren ikastetxeko lursailetan barrena mugi daitezen. 100.000 euroko balio zenbatetsia dute eta prezioa hartuko da esleipen-irizpide bakartzat. Kontratazio-organoek prozedura ireki sinplifikatua erabiltzea erabaki dute. Prozedura-mota hori aukeratzea zuzena al da?",
+        "opciones": {
+          "A": "Bai, prozedura-mota horrek 140.000 eurotik beherako balio zenbatetsia izatea eskatzen baitu.",
+          "B": "Bai, baldintza-agirian aurreikusitako adjudikazio-irizpideetan bakar bat ere ez dago balio-iritzi batez ebalua daitekeena.",
+          "C": "Ez, prozedura-mota horrek 140.000 euroko edo hortik gorako balio zenbatetsia izatea eskatzen baitu.",
+          "D": "a) eta b) erantzunak zuzenak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 13,
+          "reserva": false,
+          "pagina_es": 35
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 13,
+          "reserva": false,
+          "pagina_es": 63
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-14",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 36,
+        "pregunta": "En la dirección del Departamento de Seguridad en la que usted trabaja les gustaría realizar una Encomienda de gestión con LANBIDE para que aquella gestione los procedimientos de contratación de una serie de prestaciones necesarias en el ámbito de la gestión de su dirección. ¿Se podría hacer dicha Encomienda de gestión?",
+        "opciones": {
+          "A": "No se podría hacer, porque las encomiendas de gestión han de realizarse a órganos o entidades de la misma Administración.",
+          "B": "No se puede realizar, porque la contratación debe realizarla el órgano que tiene asignada esta competencia en función de los Decretos de estructura.",
+          "C": "Sí se puede realizar, porque las encomiendas de gestión pueden realizarse a órganos o entidades de la misma o de distinta Administración.",
+          "D": "Sí se puede realizar, siempre que LANBIDE así lo tenga establecido en sus propios estatutos."
+        }
+      },
+      "eu": {
+        "pagina": 14,
+        "pregunta": "Segurtasun Sailean lan egiten duzu, eta zure zuzendaritzan kudeaketa-gomendio bat egin nahiko zenukete LANBIDErekin, zuzendaritzaren kudeaketaren esparruan beharrezkoak diren prestazio batzuk kontratatzeko prozedurak kudea ditzan. Kudeaketa-gomendio hori egin al daiteke?",
+        "opciones": {
+          "A": "Ezin izango litzateke egin, kudeaketa-gomendioak administrazio bereko organo edo erakundeei egin behar zaizkielako.",
+          "B": "Ezin da egin, egitura-dekretuen arabera eskumen hori esleituta duen organoak egin behar duelako kontratazioa.",
+          "C": "Bai, egin daiteke, kudeaketa-gomendioak administrazio bereko edo beste bateko organo edo erakundeei egin dakizkiekeelako.",
+          "D": "Bai, egin daiteke, baldin eta LANBIDEk hala badu ezarrita bere estatutuetan."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 14,
+          "reserva": false,
+          "pagina_es": 36
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 14,
+          "reserva": false,
+          "pagina_es": 64
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-15",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 36,
+        "pregunta": "El Sr. Altuna se persona en Zuzenean-Donostia para presentar una queja sobre la actividad que el Sr. Oregi ejerce en el piso primero del inmueble en el que reside. Solicita se inicie un procedimiento sancionador enumerando las infracciones que a su juicio se cometen y la clausura del apartamento turístico. Durante la tramitación del procedimiento sancionador la Administración vasca considera que la infracción cometida por el Sr. Oregi puede ser constitutiva de infracción penal. En tal caso:",
+        "opciones": {
+          "A": "Dará traslado de las actuaciones al Ministerio Fiscal y se abstendrá de proseguir el procedimiento sancionador mientras la autoridad judicial, en su caso, no se haya pronunciado.",
+          "B": "Dará traslado de las actuaciones al Ministerio Fiscal y proseguirá el procedimiento sancionador mientras la autoridad judicial no se pronuncie.",
+          "C": "No dará traslado de las actuaciones al Ministerio Fiscal, ya que la instrucción de la causa penal ante los Tribunales de Justicia puede estar ya iniciada.",
+          "D": "Dará traslado de las actuaciones al Ministerio fiscal para que se pronuncie sobre aquellos hechos que pudieran ser constitutivos de infracción penal, sin perjuicio de continuar el expediente en vía administrativa para dirimir las posibles infracciones de carácter administrativo."
+        }
+      },
+      "eu": {
+        "pagina": 14,
+        "pregunta": "Altuna jauna Donostiako Zuzeneaneko bulegoetara joan da, bizi den eraikineko lehenengo solairuan Oregi jaunak egiten duen jarduerari buruzko kexa aurkeztera. Zehapen-prozedura hasteko eskatu du, bere ustez egiten diren arau-hausteak zerrendatu ditu eta turismo- apartamentua ixteko eskatu du. Zehapen-prozedura izapidetzean, euskal administrazioak uste du Oregi jaunak egindako arau-haustea arau-hauste penala izan daitekeela. Horrela bada:",
+        "opciones": {
+          "A": "Fiskaltzari helaraziko dizkio jarduketak, eta ez du zehapen-prozedurarekin jarraituko, harik eta agintaritza judizialak, hala badagokio, erabaki bat hartu arte.",
+          "B": "Fiskaltzari helaraziko dizkio jarduketak, eta zehapen-prozedurarekin jarraituko du, agintaritza judizialak erabaki bat hartu bitartean.",
+          "C": "Jarduketak ez dizkio Fiskaltzari helaraziko, izan ere, justizia-auzitegietan auzi penalaren instrukzioa hasita egon daiteke.",
+          "D": "Fiskaltzari helaraziko dizkio jarduketak, arau-hauste penalak izan daitezkeen egitateei buruzko iritzia eman dezan. Nolanahi ere, espedienteak administrazio-bidean jarraituko du, izan daitezkeen arau-hauste administratiboak ebazteko."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 15,
+          "reserva": false,
+          "pagina_es": 36
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 15,
+          "reserva": false,
+          "pagina_es": 64
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-16",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 36,
+        "pregunta": "Está usted supervisando los títulos presentados por una persona de nueva incorporación en su unidad de personal. La titulación requerida para la plaza es de Bachiller y la plaza tiene PL3. En la documentación no hay certificación de conocimiento de euskara, pero en los certificados de estudios se recoge que la persona ha realizado la totalidad de sus estudios universitarios en euskera y cumple el resto de requisitos de la normativa de exención. Corresponde entonces:",
+        "opciones": {
+          "A": "Dar por válida la documentación y proponer la adjudicación de la plaza.",
+          "B": "No dar por válida la documentación, porque las exenciones están reguladas sólo para el ámbito universitario.",
+          "C": "No puede darse por válida la documentación, porque el nivel acreditado es insuficiente.",
+          "D": "No dar por válida la documentación porque en nivel de euskera es preciso acreditarlo a través de los certificados emitidos por las instituciones que tienen competencia en la materia."
+        }
+      },
+      "eu": {
+        "pagina": 14,
+        "pregunta": "Pertsonaleko unitatean zaude, sartu berri den pertsona batek aurkeztutako tituluak gainbegiratzen. Plazarako eskatzen den titulazioa Batxilergoa da eta plazak 3. HE du. Agirien artean ez dago euskararen ezagutza-ziurtagiririk, baina ikasketa-ziurtagirietan jasotzen da pertsona horrek unibertsitate-ikasketa guztiak euskaraz egin dituela. Pertsona horrek, gainera, betetzen ditu salbuespen-araudiko gainerako baldintzak. Beraz, zer egingo da?:",
+        "opciones": {
+          "A": "Dokumentazioa baliozkotzat jo eta plazaren adjudikazioa proposatu.",
+          "B": "Dokumentazioa ez da baliozkotzat joko, salbuespenak bakarrik unibertsitate esparrurako baitaude araututa.",
+          "C": "Dokumentazioa ezin da baliozkotzat jo, egiaztatutako maila ez baita nahikoa.",
+          "D": "Dokumentazioa ez da baliozkotzat joko, euskara-maila arlo horretan eskumena duten erakundeek emandako ziurtagirien bidez egiaztatu behar baita."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 16,
+          "reserva": false,
+          "pagina_es": 36
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 16,
+          "reserva": false,
+          "pagina_es": 64
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-17",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 36,
+        "pregunta": "Usted trabaja en el Departamento de Educación. En la unidad en la que usted trabaja desarrollan su trabajo prácticamente en su totalidad en euskera. Una persona de su unidad le propone que presenten la documentación para conseguir el certificado BIKAIN.",
+        "opciones": {
+          "A": "No procede, la calidad lingüística se mide a través de ELEBIDE.",
+          "B": "No procede, porque este sistema está previsto para las entidades privadas del ámbito socioeconómico.",
+          "C": "No procede, porque este sistema está previsto para las entidades privadas del ámbito socioeconómico y las sociedades públicas que cumplan determinados requisitos.",
+          "D": "Es posible plantear la cuestión a sus superiores porque así está recogido en la normativa."
+        }
+      },
+      "eu": {
+        "pagina": 15,
+        "pregunta": "Hezkuntza Sailean lan egiten duzu. Zure unitatean ia osorik euskaraz egiten duzue lan. BIKAIN ziurtagiria lortzeko dokumentazioa aurkeztea proposatzen dizu zure unitateko pertsona batek.",
+        "opciones": {
+          "A": "Ez da egokia, hizkuntza-kalitatea ELEBIDEren bidez neurtzen baita.",
+          "B": "Ez da egokia, sistema hori eremu sozioekonomikoko erakunde pribatuentzat aurreikusita dagoelako.",
+          "C": "Ez da egokia, sistema hori eremu sozioekonomikoko erakunde pribatuentzat eta baldintza jakin batzuk betetzen dituzten sozietate publikoentzat aurreikusita dagoelako.",
+          "D": "Gaia nagusiei plantea dakieke, hala baitago jasota araudian."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 17,
+          "reserva": false,
+          "pagina_es": 36
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 17,
+          "reserva": false,
+          "pagina_es": 64
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-18",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 37,
+        "pregunta": "Es usted la persona responsable en una unidad que gestiona ayudas para la promoción de las energías sostenibles. Recibe una consulta de una persona particular sobre la regulación específica, condiciones de las ayudas, etc. y usted le da una respuesta por correo electrónico que al final lleva a dicha persona a realizar la solicitud de forma incorrecta. La ayuda es denegada y la persona le demanda por la vía penal por negligencia. ¿Asumirá la Administración su defensa jurídica?",
+        "opciones": {
+          "A": "No, porque la actuación ha sido negligente y ha acarreado un perjuicio que se podría haber evitado.",
+          "B": "Sí, porque usted ha actuado en el ejercicio de sus funciones.",
+          "C": "No, porque la defensa jurídica de la Administración tiene lugar en el ámbito administrativo.",
+          "D": "Sí, porque el derecho a la defensa jurídica está garantizado en la Constitución."
+        }
+      },
+      "eu": {
+        "pagina": 15,
+        "pregunta": "Energia jasangarriak sustatzeko laguntzak kudeatzen dituen unitate bateko arduraduna zara. Partikular baten kontsulta jasotzen duzu erregulazio espezifikoari, laguntzen baldintzei eta abarri buruz. Zuk posta elektronikoz erantzuten diozu eta, erantzun horren ondorioz, azkenean gaizki egiten du eskaera. Pertsona horri ukatu egiten diote laguntza eta demandatu egiten zaitu bide penalean, zabarkeriagatik. Administrazioak bere gain hartuko al du zure defentsa juridikoa?",
+        "opciones": {
+          "A": "Ez, jarduketa arduragabea izan delako eta saihestu zitekeen kaltea ekarri duelako.",
+          "B": "Bai, zure eginkizunetan jardun duzulako.",
+          "C": "Ez, administrazioaren defentsa juridikoa eremu administratiboan gertatzen delako.",
+          "D": "Bai, defentsa juridikorako eskubidea bermatuta dagoelako Konstituzioan."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 18,
+          "reserva": false,
+          "pagina_es": 37
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 18,
+          "reserva": false,
+          "pagina_es": 65
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-19",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 37,
+        "pregunta": "Siguiendo con el supuesto anterior, ¿deberá la Administración indemnizar a la persona particular agraviada en el caso de que ésta solicite responsabilidad patrimonial por la mala gestión de la persona funcionaria que le ha ocasionado un perjuicio?",
+        "opciones": {
+          "A": "No. La Administración no ha de responder por la negligencia de su personal funcionario, en todo caso se le exigirá responsabilidad disciplinaria, si se acredita que hubo dolo, culpa o negligencia graves, previa instrucción del correspondiente procedimiento.",
+          "B": "Sí. La persona particular exigirá directamente a la Administración Pública correspondiente las indemnizaciones por los daños y perjuicios causados por las autoridades y personal a su servicio.",
+          "C": "No. La persona particular se dirigirá directamente a la persona que presta sus servicios en la Administración, que en todo caso deberá de estar perfectamente identificada.",
+          "D": "No. La Administración no ha de responder por el funcionamiento anormal de los servicios públicos."
+        }
+      },
+      "eu": {
+        "pagina": 15,
+        "pregunta": "Aurreko kasuarekin jarraituz, Administrazioak kalte-ordaina eman beharko dio kaltea jasan duen partikularrari, baldin eta pertsona horrek ondare-erantzukizuna eskatzen badu kaltea eragin dion funtzionarioaren kudeaketa txarragatik?",
+        "opciones": {
+          "A": "Ez. administrazioak ez du erantzun behar bere funtzionarioen zabarkeriagatik. Nolanahi ere, diziplina-erantzukizuna eskatuko zaie, baldin eta dolo, erru edo zabarkeria astuna egon bada. Dagokion prozedura izapidetu beharko du aldez aurretik.",
+          "B": "Bai. Partikularrak zuzenean eskatuko dio dagokion administrazio publikoari haren zerbitzuko agintari eta langileek eragindako kalte eta galerak ordaintzeko.",
+          "C": "Ez. Partikularrak administrazioan lan egiten duen pertsonarengana joko du zuzenean, eta pertsona horrek behar bezala identifikatuta egon beharko du.",
+          "D": "Ez. Administrazioak ez du zerbitzu publikoen funtzionamendu anormalagatik erantzun behar."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 19,
+          "reserva": false,
+          "pagina_es": 37
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 19,
+          "reserva": false,
+          "pagina_es": 65
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-20",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 37,
+        "pregunta": "Una ciudadana llama a la Administración en la que usted trabaja, porque en su empresa la han despedido en el momento que ella ha comunicado que está embarazada, bajo el argumento de que es un riesgo para su salud el desempeño de dicho trabajo estando embarazada. Ella quiere saber si eso es discriminatorio y, en su caso, de qué tipo de discriminación se trata. De acuerdo con lo establecido en la legislación vasca en materia de igualdad de mujeres y hombres, le debe responder que:",
+        "opciones": {
+          "A": "No es discriminatorio, porque existe una justificación objetiva y razonable.",
+          "B": "Sí, es una discriminación directa por razón de sexo.",
+          "C": "Sí, es una discriminación indirecta por razón de sexo.",
+          "D": "Sí, es una discriminación sobrevenida por razón de sexo."
+        }
+      },
+      "eu": {
+        "pagina": 15,
+        "pregunta": "Herritar batek zuk lan egiten duzun administraziora deitu du. Haurdun dagoela jakinarazi duenean, enpresak kaleratu egin du, haurdun egonik bere lana osasunarentzat arriskutsua dela argudiatuta. Hori diskriminazioa ote den jakin nahi du eta, hala bada, zer diskriminazio- mota den. Emakumeen eta gizonen berdintasunaren arloko EAEko legerian ezarritakoaren arabera, honako hau erantzun behar diozu:",
+        "opciones": {
+          "A": "Ez da diskriminazioa, justifikazio objektibo eta arrazoizkoa baitago.",
+          "B": "Bai, sexuagatiko zuzeneko diskriminazioa da.",
+          "C": "Bai, sexuagatiko zeharkako diskriminazioa da.",
+          "D": "Bai, sexuagatiko diskriminazioa da, gerora sortua."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 20,
+          "reserva": false,
+          "pagina_es": 37
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 20,
+          "reserva": false,
+          "pagina_es": 65
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-21",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 37,
+        "pregunta": "Se van a realizar unas obras de ensanche del muelle de Bermeo cuyo valor estimado es de 6.000.000 de euros. ¿Este contrato está sujeto a regulación armonizada?",
+        "opciones": {
+          "A": "Sí, porque los contratos de obras cuyo valor estimado sea igual o superior a 5.382.000 euros están sujetos a regulación armonizada.",
+          "B": "No, porque los contratos de obras cuyo valor estimado sea inferior a 5.382.000 euros están sujetos a regulación armonizada.",
+          "C": "No, porque los contratos de obras cuyo valor estimado sea igual o superior a 5.382.000 euros no están sujetos a regulación armonizada.",
+          "D": "Todas las respuestas son incorrectas."
+        }
+      },
+      "eu": {
+        "pagina": 16,
+        "pregunta": "Bermeoko kaia zabaltzeko obrak egingo dira, 6.000.000 euroko balio zenbatetsia dutenak. Kontratua erregulazio harmonizatukoa al da?",
+        "opciones": {
+          "A": "Bai, 5.382.000 euroko edo gehiagoko balio zenbatetsia duten obra-kontratuak erregulazio harmonizatukoak baitira.",
+          "B": "Ez, 5.382.000 euro baino gutxiagoko balio zenbatetsia duten obra-kontratuak erregulazio harmonizatukoak baitira.",
+          "C": "Ez, 5.382.000 euroko edo gehiagoko balio zenbatetsia duten obra-kontratuak ez baitira erregulazio harmonizatukoak.",
+          "D": "Erantzun guztiak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 21,
+          "reserva": true,
+          "pagina_es": 37
+        },
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 21,
+          "reserva": true,
+          "pagina_es": 43
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 21,
+          "reserva": true,
+          "pagina_es": 59
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 21,
+          "reserva": true,
+          "pagina_es": 65
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-22",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 38,
+        "pregunta": "Una persona funcionaria, disfrutando de sus vacaciones, causa baja por enfermedad de larga duración lo que le impide finalizar el disfrute de sus vacaciones a falta de 13 días. ¿Qué ocurre en este caso?",
+        "opciones": {
+          "A": "Podrá disfrutar el periodo vacacional pendiente, aunque haya terminado el año natural a que correspondan esos días, pero siempre en el plazo de tres meses desde su incorporación.",
+          "B": "Tanto las vacaciones como los permisos no disfrutados caducan con el año natural.",
+          "C": "Podrá disfrutar el periodo vacacional pendiente, aunque haya terminado el año natural a que correspondan esos días y siempre que no hayan transcurrido más de dieciocho meses a partir del final del año en que se hayan originado.",
+          "D": "Podrá disfrutar el periodo vacacional pendiente, aunque haya terminado el año natural a que correspondan esos días y siempre que no haya transcurrido un año desde su reincorporación."
+        }
+      },
+      "eu": {
+        "pagina": 16,
+        "pregunta": "Funtzionario bat oporretan dago. Oporrak amaitzeko 13 egun falta direla, iraupen luzeko gaixotasunagatiko baja hartzen du eta ezin izango du oporraldia amaitu. Zer gertatzen da kasu horretan?",
+        "opciones": {
+          "A": "Hartzeko duen oporraldia baliatu ahal izango du, egun horiei dagokien urte naturala amaitu arren, betiere lanera itzuli eta hiru hilabeteko epe barruan.",
+          "B": "Oporrak eta hartu gabeko baimenak urte naturalarekin batera iraungitzen dira.",
+          "C": "Hartzeko duen oporraldia baliatu ahal izango du, egun horiei dagokien urte naturala amaitu arren, betiere egun horiek sortu diren urtea amaitu denetik hemezortzi hilabete baino gehiago igaro ez badira.",
+          "D": "Hartzeko duen oporraldia baliatu ahal izango du, egun horiei dagokien urte naturala amaitu arren, eta betiere lanera itzuli denetik urtebete igaro ez bada."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 22,
+          "reserva": true,
+          "pagina_es": 38
+        },
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 22,
+          "reserva": true,
+          "pagina_es": 43
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 22,
+          "reserva": true,
+          "pagina_es": 59
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 22,
+          "reserva": true,
+          "pagina_es": 66
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-23",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 38,
+        "pregunta": "La Dirección de Puertos y Asuntos Marítimos va a licitar un contrato de servicio para la limpieza de los puertos competencia de la Comunidad Autónoma del País Vasco, cuyo valor estimado es superior a 100.000 €. El director de la citada dirección le dice a usted que habrá que tener sumo cuidado en la elaboración de todos los documentos, ya que podrán ser objeto de recurso especial algunas actuaciones. Señale cuáles:",
+        "opciones": {
+          "A": "Los anuncios de licitación, los pliegos y los documentos contractuales que establezcan las condiciones que deban regir la contratación.",
+          "B": "Los pliegos y los documentos contractuales que establezcan las condiciones que deban regir la contratación, pero no los anuncios de licitación.",
+          "C": "Los anuncios de licitación, los pliegos, pero no los documentos contractuales que establezcan las condiciones que deban regir la contratación.",
+          "D": "Los anuncios de licitación y los documentos contractuales que establezcan las condiciones que deban regir la contratación, pero no los pliegos."
+        }
+      },
+      "eu": {
+        "pagina": 16,
+        "pregunta": "Portu eta Itsas Gaietako Zuzendaritzak zerbitzu-kontratu bat lizitatuko du Euskal Autonomia Erkidegoaren eskumenekoak diren portuak garbitzeko. Kontratu horren balio zenbatetsia 100.000 €-tik gorakoa da. Zuzendariak esan dizu kontu handiz egin beharko direla dokumentu guztiak, jarduketa hauen kontra errekurtso berezia jar daitekeelako:",
+        "opciones": {
+          "A": "Lizitazio-iragarkiak, baldintza-agiriak eta kontratazioa arautu behar duten baldintzak ezartzen dituzten kontratu-dokumentuak.",
+          "B": "Baldintza-agiriak eta kontratazioa arautu behar duten baldintzak ezartzen dituzten kontratu- dokumentuak, baina ez lizitazio-iragarkiak.",
+          "C": "Lizitazio-iragarkiak eta baldintza-agiriak, baina ez kontratazioa arautu behar duten baldintzak ezartzen dituzten kontratu-dokumentuak.",
+          "D": "Lizitazio-iragarkiak eta kontratazioa arautu behar duten baldintzak ezartzen dituzten kontratu- dokumentuak, baina ez baldintza-agiriak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 23,
+          "reserva": true,
+          "pagina_es": 38
+        },
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 23,
+          "reserva": true,
+          "pagina_es": 44
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 23,
+          "reserva": true,
+          "pagina_es": 60
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 23,
+          "reserva": true,
+          "pagina_es": 66
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-24",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 38,
+        "pregunta": "El partido XKXK, que cuenta con 16 escaños en el Parlamento Vasco pretende que se reforme el Estatuto de Autonomía en lo referente a los símbolos de la Comunidad Autónoma. ¿Es suficiente la representación que ostenta para que pueda proponer por si sólo la iniciativa de reforma?",
+        "opciones": {
+          "A": "No, porque es necesario que la mayoría absoluta de la cámara proponga la iniciativa.",
+          "B": "No, porque es necesario que el Parlamento por unanimidad proponga la iniciativa de reforma.",
+          "C": "Sí, porque cuenta con más de la quinta parte de los 75 parlamentarios o parlamentarias.",
+          "D": "Sí, porque es suficiente con que un único parlamentario o parlamentaria proponga la iniciativa de reforma."
+        }
+      },
+      "eu": {
+        "pagina": 16,
+        "pregunta": "XKXK alderdiak 16 jarleku ditu Eusko Legebiltzarrean, eta Autonomia Estatutua erreformatzea nahi du, autonomia-erkidegoaren sinboloei dagokienez. Nahikoa al da duen ordezkaritza erreforma-ekimena bere kabuz proposatzeko?",
+        "opciones": {
+          "A": "Ez, Legebiltzarrak proposatu behar du ekimena, gehiengo osoz.",
+          "B": "Ez, Legebiltzarrak proposatu behar du erreforma-ekimena, aho batez.",
+          "C": "Bai, 75 legebiltzarkideen bostena baino gehiago dituelako.",
+          "D": "Bai, nahikoa delako legebiltzarkide bakar batek erreforma-ekimena proposatzea."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 24,
+          "reserva": true,
+          "pagina_es": 38
+        },
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 24,
+          "reserva": true,
+          "pagina_es": 44
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 24,
+          "reserva": true,
+          "pagina_es": 60
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 24,
+          "reserva": true,
+          "pagina_es": 66
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B1-25",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 38,
+        "pregunta": "La Dirección de Infraestructuras del Transporte va a celebrar un contrato de concesión de obras. Este contrato tiene por objeto la realización por la o el concesionario de algunas de las prestaciones a que se refiere el contrato de obras:",
+        "opciones": {
+          "A": "Incluidas las de restauración y reparación de construcciones existentes, así como la conservación y mantenimiento de los elementos construidos.",
+          "B": "Incluidas las de restauración y reparación de construcciones existentes, excepto la conservación y mantenimiento de los elementos construidos.",
+          "C": "Incluidas las de conservación y mantenimiento de los elementos construidos, salvo la restauración y reparación de construcciones existentes.",
+          "D": "Salvo las de conservación y mantenimiento de los elementos construidos y la restauración y reparación de construcciones existentes."
+        }
+      },
+      "eu": {
+        "pagina": 17,
+        "pregunta": "Garraio Azpiegituren Zuzendaritzak obra-emakidako kontratu bat egingo du. Kontratu horren xedea da emakidadunak obra-kontratuan aipatzen diren prestazioetako batzuk egitea:",
+        "opciones": {
+          "A": "Lehendik ziren eraikuntzak berriztatzea eta konpontzea barne, bai eta eraikitako elementuak kontserbatzea eta mantentzea ere.",
+          "B": "Lehendik ziren eraikuntzak berriztatzea eta konpontzea barne, eraikitako elementuak kontserbatzea eta mantentzea izan ezik.",
+          "C": "Eraikitako elementuak kontserbatzea eta mantentzea barne, lehendik ziren eraikuntzak berriztatzea eta konpontzea izan ezik.",
+          "D": "Eraikitako elementuak kontserbatzea eta mantentzea eta lehendik ziren eraikuntzak berriztatzea eta konpontzea izan ezik."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B1",
+          "numero": 25,
+          "reserva": true,
+          "pagina_es": 38
+        },
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 25,
+          "reserva": true,
+          "pagina_es": 44
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 25,
+          "reserva": true,
+          "pagina_es": 60
+        },
+        {
+          "modelo": "B",
+          "parte": "B2",
+          "numero": 25,
+          "reserva": true,
+          "pagina_es": 66
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-01",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 39,
+        "pregunta": "Usted trabaja en el Departamento de Economía y Hacienda. Un Ayuntamiento presenta una solicitud en su oficina por correo electrónico, ¿cómo le corresponde actuar según la Ley 40/2015, de Régimen jurídico del Sector Público?",
+        "opciones": {
+          "A": "Debe aceptar la solicitud, porque las Administraciones pueden elegir su forma de comunicación con las demás Administraciones siempre que quede constancia de las actuaciones.",
+          "B": "Debe aceptar la solicitud y responderle por el mismo medio.",
+          "C": "Debe rechazarla e instarle a que presente la solicitud por medios electrónicos que cumplan las condiciones establecidas por la normativa vigente.",
+          "D": "Debe aceptar su solicitud y responderle por medios electrónicos que cumplan las condiciones establecidas por la normativa vigente."
+        }
+      },
+      "eu": {
+        "pagina": 17,
+        "pregunta": "Ekonomia eta Ogasun Sailean lan egiten duzu. Udal batek eskaera bat aurkeztu du posta elektronikoz zure bulegoan. Sektore Publikoaren Araubide Juridikoaren 40/2015 Legearen arabera, nola jokatu behar duzu?",
+        "opciones": {
+          "A": "Eskaera onartu behar duzu, administrazioek beste administrazioekin komunikatzeko modua aukera dezaketelako, jarduketak jasota geratzen badira.",
+          "B": "Eskaera onartu behar duzu, eta bide beretik erantzun.",
+          "C": "Eskaera atzera bota behar duzu eta indarrean dagoen araudiak ezarritako baldintzak betetzen dituzten bitarteko elektronikoen bidez aurkezteko eskatu behar diozu eskatzaileari.",
+          "D": "Eskaera onartu behar duzu eta indarrean dagoen araudiak ezarritako baldintzak betetzen dituzten bitarteko elektronikoen bidez erantzun behar diozu."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 1,
+          "reserva": false,
+          "pagina_es": 39
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 1,
+          "reserva": false,
+          "pagina_es": 55
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-02",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 39,
+        "pregunta": "Eneko recibe la notificación de la desestimación de su recurso sobre la denegación de ayuda para rehabilitación de su vivienda de forma electrónica. Eneko, que no había señalado dicho medio electrónico para relacionarse con la administración, ve que tiene un aviso en su buzón de correo electrónico, pero no accede al contenido de la notificación. ¿Se puede dar por notificada la resolución de desestimación?",
+        "opciones": {
+          "A": "Sí, porque los planes de modernización administrativa requieren de la utilización de medios electrónicos como preferentes.",
+          "B": "Sí, siempre que así lo decida la Administración en función del colectivo al que pertenezca.",
+          "C": "No, porque Eneko no había señalado dicho medio electrónico para relacionarse con la administración.",
+          "D": "Únicamente cuando se desconozca el domicilio de Eneko."
+        }
+      },
+      "eu": {
+        "pagina": 17,
+        "pregunta": "Enekok modu elektronikoan jaso du bere etxebizitza birgaitzeko laguntza ukatzeagatik jarritako errekurtsoa ezetsi izanaren jakinarazpena. Enekok ez zuen bitarteko elektroniko hori adierazi administrazioarekin harremanetan jartzeko eta, hala ere, bere postontzi elektronikoan abisu bat duela ikusi du, baina ez da jakinarazpenaren edukira sartu. Ezesteko ebazpena jakinarazitzat jo al daiteke?",
+        "opciones": {
+          "A": "Bai, administrazioa modernizatzeko planek bitarteko elektronikoen erabilera lehenestea eskatzen dutelako.",
+          "B": "Bai, Eneko zer kolektibotakoa den kontuan hartuta administrazioak hala erabakitzen badu.",
+          "C": "Ez, Enekok ez zuelako bitarteko elektroniko hori adierazi administrazioarekin harremanetan jartzeko.",
+          "D": "Enekoren bizilekua zein den ez baldin badakizu, bai."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 2,
+          "reserva": false,
+          "pagina_es": 39
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 2,
+          "reserva": false,
+          "pagina_es": 55
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-03",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 39,
+        "pregunta": "La entidad WWW, beneficiaria de un régimen de ayudas, ha incumplido alguna de las condiciones por la que se le concedió la subvención. El órgano competente ha procedido a solicitarle el reintegro de parte de la cantidad percibida. Las cantidades a reintegrar tendrán la consideración de:",
+        "opciones": {
+          "A": "Tasa.",
+          "B": "Tributo.",
+          "C": "Ingresos de derecho público.",
+          "D": "Ingresos de derecho privado."
+        }
+      },
+      "eu": {
+        "pagina": 17,
+        "pregunta": "WWW erakundea laguntza-erregimen baten onuraduna da eta ez du bete dirulaguntza emateko baldintzaren bat. Hortaz, jasotako zenbatekoaren zati bat itzultzeko eskatu dio organo eskudunak. Itzuli beharreko zenbatekoak zer motatakoak dira?",
+        "opciones": {
+          "A": "Tasa.",
+          "B": "Tributua.",
+          "C": "Zuzenbide publikoko sarrerak.",
+          "D": "Zuzenbide pribatuko sarrerak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 3,
+          "reserva": false,
+          "pagina_es": 39
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 3,
+          "reserva": false,
+          "pagina_es": 55
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-04",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 39,
+        "pregunta": "Una persona funcionaria va a solicitar la excedencia para atender al cuidado de una o un familiar que se encuentra a su cargo, por una discapacidad que le impide valerse por sí mismo y que no desempeña actividad retribuida. Por ello plantea una consulta en su Unidad de personal sobre las condiciones de dicha excedencia. En respuesta a ello, le dan la referencia normativa y le adelantan que (señale la respuesta correcta):",
+        "opciones": {
+          "A": "La puede solicitar tanto el personal funcionario de carrera, como el interino y el personal laboral fijo.",
+          "B": "El personal en esa situación no podrá participar en los cursos de formación que convoque la Administración.",
+          "C": "El puesto de trabajo desempeñado se reservará durante un año, en el caso del personal funcionario de carrera. Transcurrido este período, dicha reserva lo es a un puesto en la misma localidad y de igual retribución.",
+          "D": "El tiempo de permanencia en esta situación será computable a efectos de trienios, carrera y derechos en el régimen de Seguridad Social, que sea de aplicación."
+        }
+      },
+      "eu": {
+        "pagina": 18,
+        "pregunta": "Funtzionario batek eszedentzia eskatuko du ardurapean duen senide bat –desgaitasunagatik bere kasa moldatu ezin duena eta ordainpeko jarduerarik egiten ez duena– zaintzeko. Hori dela-eta, eszedentzia horren baldintzei buruzko kontsulta bat egin du pertsonaleko bere unitatean. Kontsultari erantzunez, arau-erreferentzia eman diote eta hauxe aurreratu diote (adierazi erantzun zuzena):",
+        "opciones": {
+          "A": "Karrerako funtzionarioek, bitarteko funtzionarioek eta langile lan-kontratudun finkoek eska dezakete eszedentzia hori.",
+          "B": "Eszedentzia horretan dauden langileek ezingo dute parte hartu administrazioak antolatzen dituen prestakuntza-ikastaroetan.",
+          "C": "Karrerako funtzionarioa izanez gero, langileari urtebetez gordeko zaio betetzen duen lanpostua. Denbora hori pasatutakoan, herri berean dagoen eta ordainsari berdina duen beste lanpostu bat gordeko zaio.",
+          "D": "Egoera horretan emandako denbora kontatu egingo da hirurtekoetarako, karrerarako eta aplikatu beharreko Gizarte Segurantzako erregimeneko eskubideetarako."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 4,
+          "reserva": false,
+          "pagina_es": 39
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 4,
+          "reserva": false,
+          "pagina_es": 55
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-05",
+      "correcta": null,
+      "anulada": true,
+      "es": {
+        "pagina": 40,
+        "pregunta": "Está usted preparando una orden de subvenciones. La regulación del régimen general de ayudas y subvenciones públicas, cuya gestión corresponda a la Administración General de la Comunidad Autónoma de Euskadi y a sus organismos autónomos, se encuentra recogida en la siguiente norma:",
+        "opciones": {
+          "A": "No existe normativa específica de subvenciones en la CAPV.",
+          "B": "Ley 38/2003, de 17 de noviembre, General de Subvenciones.",
+          "C": "Decreto Legislativo 1/1997, de 11 de noviembre, por el que se aprueba el Texto Refundido de la Ley de Principios Ordenadores de la Hacienda General del País Vasco.",
+          "D": "Decreto Legislativo 1/2011, de 24 de mayo, por el que se aprueba el texto refundido de las disposiciones legales vigentes en materia de régimen presupuestario de Euskadi y se regula el régimen presupuestario aplicable a las fundaciones y consorcios del sector público de la Comunidad Autónoma de Euskadi."
+        }
+      },
+      "eu": {
+        "pagina": 18,
+        "pregunta": "Dirulaguntzen agindu bat prestatzen ari zara. Honako arau honetan dago jasota Euskal Autonomia Erkidegoko Administrazio Orokorrak eta haren erakunde autonomoek kudeatu beharreko laguntza eta dirulaguntza publikoen araubide orokorraren erregulazioa:",
+        "opciones": {
+          "A": "EAEn ez dago dirulaguntzen inguruko araudi espezifikorik.",
+          "B": "38/2003 Lege Orokorra, azaroaren 17koa, Diru-laguntzei buruzkoa.",
+          "C": "1/1997 Legegintzako Dekretua, azaroaren 11koa, Euskadiko Ogasun Nagusiaren Antolarauei buruzko Legearen Testu Bategina onartzen duena.",
+          "D": "1/2011 Legegintzako Dekretua, maiatzaren 24koa, Euskadiko aurrekontu-araubidearen arloan indarrean diren lege-xedapenen testu bategina onartzen duena eta Euskal Autonomia Erkidegoko sektore publikoko fundazio eta partzuergoei aplikatu beharreko aurrekontu-araubidea arautzen duena."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 5,
+          "reserva": false,
+          "pagina_es": 40
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 5,
+          "reserva": false,
+          "pagina_es": 56
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-06",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 40,
+        "pregunta": "Una ordenanza, personal laboral de la Administración, que trabaja en jornada de tarde, y que atiende a todo el organismo en este horario, va a ser operada y se prevé que permanezca en situación de Incapacidad Transitoria durante un período de, al menos, cuatro meses. En este caso, ¿cuál es la fórmula a elegir para suplir a la trabajadora?",
+        "opciones": {
+          "A": "El nombramiento de una persona funcionaria interina para la sustitución transitoria de la persona titular del puesto.",
+          "B": "El nombramiento de una persona funcionaria interina por exceso o acumulación de tareas por un plazo máximo de 4 meses, para la sustitución transitoria de la persona titular del puesto.",
+          "C": "La contratación de personal laboral por tiempo definido para la sustitución de la persona con derecho a reserva de plaza.",
+          "D": "La contratación de personal laboral temporal para la sustitución de la persona con derecho a reserva de plaza."
+        }
+      },
+      "eu": {
+        "pagina": 18,
+        "pregunta": "Mandatari bat, administrazioko langile lan-kontratuduna dena, arratsaldeko lanaldian lan egiten duena eta erakunde osoari zerbitzuak ordutegi horretan ematen dizkiona, operatu egingo dute eta aurreikusten da gutxienez lau hilabetez egongo dela ezintasun iragankorrarekin. Kasu honetan, zer formula aukeratu behar da langilea ordezkatzeko?",
+        "opciones": {
+          "A": "Bitarteko funtzionario bat izendatu behar da lanpostuaren titularra aldi baterako ordezka dezan.",
+          "B": "Zeregin-kopuru handiegia edo zeregin-pilaketa dela-eta, bitarteko funtzionario bat izendatu behar da, gehienez 4 hilabeterako, lanpostuaren titularra aldi baterako ordezka dezan.",
+          "C": "Langile lan-kontratudun bat kontratatu behar da denbora jakin baterako, lanpostua gordetzeko eskubidea duen pertsona ordezka dezan.",
+          "D": "Aldi baterako langile lan-kontratudun bat kontratatu behar da lanpostua gordetzeko eskubidea duen pertsona ordezka dezan."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 6,
+          "reserva": false,
+          "pagina_es": 40
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 6,
+          "reserva": false,
+          "pagina_es": 56
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-07",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 40,
+        "pregunta": "La Viceconsejera de su departamento ha decidido delegar la firma de algunas de sus resoluciones que son de su competencia, en su Directora correspondiente, con los límites establecidos en la normativa vigente. Señale la respuesta correcta:",
+        "opciones": {
+          "A": "No podrá delegarla para las materias que ostente asimismo por delegación.",
+          "B": "No podrá realizarla para órganos o unidades administrativas de nivel inferior.",
+          "C": "Podrá delegarla pero para su validez será necesaria la publicación.",
+          "D": "Podrá realizarla y para su validez no será necesaria la publicación."
+        }
+      },
+      "eu": {
+        "pagina": 18,
+        "pregunta": "Zure saileko sailburuordeak erabaki du dagokion zuzendariari eskuordetzea bere eskumenekoak diren zenbait ebazpenen sinadura, indarrean dagoen araudiaren mugekin. Adierazi zein den erantzun zuzena:",
+        "opciones": {
+          "A": "Ezin izango du eskuordetu berak ere eskuordetza bidez jaso dituen gaietarako.",
+          "B": "Ezin izango die eskuordetu beheragoko mailako administrazio-organo edo -unitateei.",
+          "C": "Eskuordetu ahal izango du baina, baliozkoa izateko, beharrezkoa izango da argitaratzea.",
+          "D": "Eskuordetu ahal izango du eta, baliozkoa izateko, ez da beharrezkoa izango argitaratzea."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 7,
+          "reserva": false,
+          "pagina_es": 40
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 7,
+          "reserva": false,
+          "pagina_es": 56
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-08",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 40,
+        "pregunta": "Una persona empleada pública ha generado una serie de horas en exceso, que, cumpliendo con los criterios de autorización le han sido reconocidas. Conforme a los criterios de disfrute (señale la respuesta correcta):",
+        "opciones": {
+          "A": "El disfrute de las horas generadas se realizará a elección de la persona trabajadora y dentro del año natural en el que se han generado.",
+          "B": "El disfrute de las horas generadas vendrá determinado por el momento que las necesidades del Servicio lo permitan y tras la autorización de la Dirección de Relaciones Laborales.",
+          "C": "El tiempo que compensar se contabilizará mensualmente, pudiendo disfrutarse la compensación calculada, en el semestre siguiente.",
+          "D": "El disfrute deberá efectuarse en el trimestre siguiente a la fecha de su cómputo. Únicamente, en caso de imposibilidad de disfrute por necesidades de servicio, se abrirá un nuevo plazo trimestral."
+        }
+      },
+      "eu": {
+        "pagina": 19,
+        "pregunta": "Enplegatu publiko batek soberako ordu batzuk sortu ditu, baimen-irizpideak betez aitortu zaizkionak. Ordu horiek baliatzeko irizpideen arabera, zein da erantzun zuzena?",
+        "opciones": {
+          "A": "Langileak erabakiko du sortutako orduak noiz baliatu, baina betiere sortu dituen urte naturalaren barruan baliatu behar ditu.",
+          "B": "Zerbitzuko beharrek ahalbidetzen dutenean eta Lan Harremanen Zuzendaritzak baimena eman ondoren baliatuko dira sortutako orduak.",
+          "C": "Konpentsatu beharreko denbora hilero zenbatuko da, eta kalkulatutako konpentsazioa hurrengo seihilekoan baliatu ahal izango da.",
+          "D": "Orduak sortzeko data zein den, handik hurrengo hiruhilekoan baliatu behar dira. Zerbitzuko beharrak direla-eta ezinezkoa bada ordu horiek baliatzea, beste hiru hilabeteko epea irekiko da."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 8,
+          "reserva": false,
+          "pagina_es": 40
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 8,
+          "reserva": false,
+          "pagina_es": 56
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-09",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 41,
+        "pregunta": "El Departamento de Planificación Territorial, Vivienda y Transportes está elaborando una línea de ayudas dirigida jóvenes menores de 30 años para sufragar el gasto del alquiler de su vivienda habitual. En general, como cualquier tipo de ayuda que se otorgue con cargo a los presupuestos generales de la CAE, ajustarán su actividad subvencional (señale la respuesta correcta):",
+        "opciones": {
+          "A": "A los principios de publicidad, competencia y objetividad.",
+          "B": "A los principios de publicidad, concurrencia e igualdad.",
+          "C": "A los principios de publicidad, exactitud y generalidad.",
+          "D": "A los principios de publicidad, concurrencia y objetividad."
+        }
+      },
+      "eu": {
+        "pagina": 19,
+        "pregunta": "Lurralde Plangintza, Etxebizitza eta Garraio Saila laguntza-lerro bat prestatzen ari da, 30 urtetik beherako gazteei ohiko etxebizitzaren alokairuaren gastua ordaintzen laguntzeko. Oro har, EAEko aurrekontu orokorren kontura ematen den beste edozein laguntza motatan bezala, zer printzipioren arabera gauzatuko da dirulaguntza emateko jarduera?",
+        "opciones": {
+          "A": "Publikotasun-, lehia- eta objektibotasun-printzipioak.",
+          "B": "Publikotasun-, konkurrentzia- eta berdintasun-printzipioak.",
+          "C": "Publikotasun-, zehaztasun- eta orokortasun-printzipioak.",
+          "D": "Publikotasun-, konkurrentzia- eta objektibotasun-printzipioak"
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 9,
+          "reserva": false,
+          "pagina_es": 41
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 9,
+          "reserva": false,
+          "pagina_es": 57
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-10",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 41,
+        "pregunta": "Usted es responsable de presupuestos en una Dirección de Servicios del Gobierno Vasco. Su director le dice que están a falta de crédito para llevar a cabo unas actuaciones necesarias para cumplir los objetivos y que analice a ver si los siguientes ingresos derivados de las siguientes operaciones son susceptibles de habilitación de nuevo crédito de pago. ¿Cuál es la respuesta incorrecta?",
+        "opciones": {
+          "A": "Ingresos por enajenaciones de bienes de patrimonio.",
+          "B": "Ingresos por prestaciones de servicios.",
+          "C": "Ingresos por devolución de pagos efectuados.",
+          "D": "Otros ingresos, incluso de tributos propios, que superen las cifras consignadas en los estados de ingresos de los Presupuestos de la Administración de la Comunidad Autónoma."
+        }
+      },
+      "eu": {
+        "pagina": 19,
+        "pregunta": "Aurrekontuen arduraduna zara Eusko Jaurlaritzako zerbitzu-zuzendaritza batean. Zuzendariak esan dizu ez dagoela kreditu nahikorik helburuak betetzeko beharrezkoak diren jarduketa batzuk egiteko, eta eskatu dizu aztertzeko eragiketa hauetako zeinetatik datozen diru-sarrerek eragin dezaketen ordainketa-kreditu berri bat gaitzea. Zein da erantzun okerra?",
+        "opciones": {
+          "A": "Ondare-ondasunak besterentzeagatiko diru-sarrerak.",
+          "B": "Zerbitzuak emateagatiko diru-sarrerak.",
+          "C": "Egindako ordainketak itzultzeagatiko diru-sarrerak.",
+          "D": "Bestelako diru-sarrerak, baita tributu propioetatik datozenak ere, autonomia-erkidegoko administrazioaren aurrekontuetako sarreren egoera-orrian izendatutako zenbatekoak gainditzen dituztenak."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 10,
+          "reserva": false,
+          "pagina_es": 41
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 10,
+          "reserva": false,
+          "pagina_es": 57
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-11",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 41,
+        "pregunta": "Está usted gestionando las nóminas del personal de su Departamento. Las retribuciones básicas, están integradas por:",
+        "opciones": {
+          "A": "El sueldo y los trienios.",
+          "B": "El sueldo, los trienios y las gratificaciones extraordinarias.",
+          "C": "El sueldo, los trienios y el complemento de destino.",
+          "D": "El sueldo, los trienios, el complemento específico y el complemento de productividad."
+        }
+      },
+      "eu": {
+        "pagina": 19,
+        "pregunta": "Zure saileko langileen nominak kudeatzen ari zara. Zer sartzen da oinarrizko ordainsarien barruan?",
+        "opciones": {
+          "A": "Soldata eta hirurtekoak.",
+          "B": "Soldata, hirurtekoak eta aparteko haborokinak.",
+          "C": "Soldata, hirurtekoak eta lanpostu-mailako osagarria.",
+          "D": "Soldata, hiruhilekoak, berariazko osagarria eta produktubitate-osagarria."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 11,
+          "reserva": false,
+          "pagina_es": 41
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 11,
+          "reserva": false,
+          "pagina_es": 57
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-12",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 41,
+        "pregunta": "Es usted responsable de la elaboración del presupuesto en una Dirección del Departamento de Desarrollo Económico, Sostenibilidad y Medio Ambiente. Según la estructura presupuestaria del sector público de la CAPV el presupuesto que usted prepara deberá de constar de un estado de gastos y un estado de ingresos, clasificados en base a los siguientes criterios (señale la respuesta correcta):",
+        "opciones": {
+          "A": "Clasificación funcional y por programas y clasificación económica.",
+          "B": "Clasificación orgánica y clasificación económica.",
+          "C": "Clasificación económica, funcional y orgánica.",
+          "D": "Ninguna de las respuestas es correcta."
+        }
+      },
+      "eu": {
+        "pagina": 19,
+        "pregunta": "Ekonomiaren Garapen, Jasangarritasun eta Ingurumen Saileko zuzendaritza bateko aurrekontua egiteko arduraduna zara. EAEko sektore publikoaren aurrekontu-egituraren arabera, zu prestatzen ari zaren aurrekontuak gastuen egoera-orria eta sarreren egoera-orria izan beharko ditu, honako irizpide hauen arabera sailkatuta (adierazi erantzun zuzena):",
+        "opciones": {
+          "A": "Sailkapen funtzionala eta programen araberakoa, eta sailkapen ekonomikoa.",
+          "B": "Sailkapen organikoa eta sailkapen ekonomikoa.",
+          "C": "Sailkapen ekonomiko, funtzional eta organikoa.",
+          "D": "Erantzun guztiak okerrak dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 12,
+          "reserva": false,
+          "pagina_es": 41
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 12,
+          "reserva": false,
+          "pagina_es": 57
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-13",
+      "correcta": "A",
+      "anulada": false,
+      "es": {
+        "pagina": 41,
+        "pregunta": "En la unidad en la que usted está trabajando hace tres años que no se ha realizado reconocimiento médico. Según la Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales",
+        "opciones": {
+          "A": "La Administración tiene la obligación de vigilar periódicamente la salud de su personal en función de los riesgos a los que estén sometidas las personas trabajadoras.",
+          "B": "La Ley establece la periodicidad de la vigilancia de la salud del personal empleado en función de los sectores empresariales y productivos.",
+          "C": "La Administración tiene la obligación de realizar un reconocimiento médico de su personal una vez al año.",
+          "D": "Las obligaciones en materia de vigilancia de la salud variarán en función del número de personas trabajadoras."
+        }
+      },
+      "eu": {
+        "pagina": 20,
+        "pregunta": "Lan egiten duzun unitatean hiru urte dira mediku-azterketarik ez dela egin. Lan-arriskuen prebentzioari buruzko azaroaren 8ko 31/1995 Legearen arabera:",
+        "opciones": {
+          "A": "Administrazioak bere langileen osasuna zaindu beharko du aldian-aldian, lanari datxezkion arriskuak aintzat hartuta.",
+          "B": "Legeak enplegatuen osasunaren zaintzaren aldizkakotasuna ezartzen du, enpresa- eta produkzio- sektoreen arabera.",
+          "C": "Administrazioak urtean behin egin behar die mediku-azterketa bere langileei.",
+          "D": "Osasuna zaintzeko betebeharrak langile-kopuruaren arabera aldatuko dira."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 13,
+          "reserva": false,
+          "pagina_es": 41
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 13,
+          "reserva": false,
+          "pagina_es": 57
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-14",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 42,
+        "pregunta": "Está usted supervisando los títulos presentados por una persona de nueva incorporación en su unidad de personal. La titulación requerida para la plaza es de Bachiller y PL3. En la documentación no hay certificación de conocimiento de euskera, pero en los certificados de estudios se recoge que la persona ha realizado sus estudios universitarios en euskera. Según la normativa vigente:",
+        "opciones": {
+          "A": "No es admisible, porque el certificado que acredite su conocimiento de euskera es requisito indispensable para la adjudicación de la plaza.",
+          "B": "Es admisible dependiendo del cumplimiento de determinados requisitos.",
+          "C": "Es admisible para las titulaciones de filología vasca, estudios vascos y similares.",
+          "D": "No es admisible, porque la normativa de exención sólo abarca en su ámbito de actuación a las titulaciones universitarias."
+        }
+      },
+      "eu": {
+        "pagina": 20,
+        "pregunta": "Pertsonaleko zure unitatean sartu berri den pertsona batek aurkeztutako tituluak gainbegiratzen ari zara. Plazarako eskatzen den titulazioa Batxilergoa da eta plazak 3. HE du. Agirien artean ez dago euskararen ezagutza-ziurtagiririk, baina ikasketa-ziurtagirietan jasotzen da pertsona horrek unibertsitate-ikasketak euskaraz egin dituela. Indarrean dagoen araudiaren arabera:",
+        "opciones": {
+          "A": "Ez da onargarria, euskararen ezagutza egiaztatzen duen ziurtagiria edukitzea ezinbesteko baldintza baita lanpostua esleitzeko.",
+          "B": "Onargarria da, baldintza jakin batzuk betetzen badira.",
+          "C": "Onargarria da Euskal Filologiako, Euskal Ikasketetako eta antzeko titulazioetarako.",
+          "D": "Ez da onargarria, salbuespen-araudiak unibertsitate-titulazioak bakarrik hartzen baititu bere jarduketa-eremuan."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 14,
+          "reserva": false,
+          "pagina_es": 42
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 14,
+          "reserva": false,
+          "pagina_es": 58
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-15",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 42,
+        "pregunta": "Usted trabaja en el Departamento de Seguridad. En la unidad en la que usted trabaja desarrollan su trabajo prácticamente en su totalidad en euskera. Una persona de su unidad le propone que presenten la documentación para conseguir el certificado BIKAIN.",
+        "opciones": {
+          "A": "No procede, la calidad lingüística se mide a través de ELEBIDE.",
+          "B": "No procede, porque este sistema está previsto para las entidades privadas del ámbito socioeconómico.",
+          "C": "No procede, porque este sistema está previsto para las entidades privadas del ámbito socioeconómico y las sociedades públicas que cumplan determinados requisitos.",
+          "D": "Es posible plantear la cuestión a sus superiores."
+        }
+      },
+      "eu": {
+        "pagina": 20,
+        "pregunta": "Segurtasun Sailean lan egiten duzu. Zure unitatean ia osorik euskaraz egiten duzue lan. BIKAIN ziurtagiria lortzeko dokumentazioa aurkeztea proposatzen dizu zure unitateko pertsona batek.",
+        "opciones": {
+          "A": "Ez da egokia, hizkuntza-kalitatea ELEBIDEren bidez neurtzen baita.",
+          "B": "Ez da egokia, sistema hori eremu sozioekonomikoko erakunde pribatuentzat aurreikusita dagoelako.",
+          "C": "Ez da egokia, sistema hori eremu sozioekonomikoko erakunde pribatuentzat eta baldintza jakin batzuk betetzen dituzten sozietate publikoentzat aurreikusita dagoelako.",
+          "D": "Gaia nagusiei plantea dakieke."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 15,
+          "reserva": false,
+          "pagina_es": 42
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 15,
+          "reserva": false,
+          "pagina_es": 58
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-16",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 42,
+        "pregunta": "La persona responsable de la unidad administrativa en la que usted trabaja le pregunta si en unas ayudas para la contratación y el autoempleo es legal que el importe económico de las ayudas sea superior para las mujeres en aquellos sectores que ellas están infrarrepresentadas. De acuerdo con lo establecido en la legislación vasca en materia de igualdad de mujeres y hombres, le debe responder que:",
+        "opciones": {
+          "A": "No es legal; es discriminatorio, porque no existir una razón objetiva que justifique la diferencia de trato.",
+          "B": "Es legal, pero se tiene que plantear como una medida específica y temporal destinada a eliminar o reducir dicha infrarrepresentación.",
+          "C": "Es legal y debe plantearse como una medida general y permanente para superar la situación de discriminación.",
+          "D": "Aunque la práctica es habitual, la normativa en cuestión no prevé tal posibilidad."
+        }
+      },
+      "eu": {
+        "pagina": 20,
+        "pregunta": "Zuk lan egiten duzun administrazio-unitateko arduradunak galdetu dizu ea legezkoa den kontrataziorako eta autoenplegurako laguntzetan zenbateko ekonomiko handiagoa jartzea emakumeentzat, emakumeen ordezkaritza urria dagoen sektoreetan. Emakumeen eta gizonen berdintasunaren arloko EAEko legerian ezarritakoaren arabera, honako hau erantzun behar diozu:",
+        "opciones": {
+          "A": "Ez da legezkoa; diskriminatzailea da, ez baitago tratu-desberdintasuna justifikatzen duen arrazoi objektiborik.",
+          "B": "Legezkoa da, baina berariazko eta aldi baterako neurri gisa planteatu behar da, emakumeen ordezkaritza urri hori ezabatzeko edo murrizteko.",
+          "C": "Legezkoa da, eta diskriminazio-egoera gainditzeko neurri orokor eta iraunkor gisa planteatu behar da.",
+          "D": "Praktika ohikoa den arren, araudi horrek ez du halako aukerarik aurreikusten."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 16,
+          "reserva": false,
+          "pagina_es": 42
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 16,
+          "reserva": false,
+          "pagina_es": 58
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-17",
+      "correcta": "C",
+      "anulada": false,
+      "es": {
+        "pagina": 42,
+        "pregunta": "En el Departamento en el que usted trabaja han articulado una fórmula conjunta de actuación con otra Administración para el desarrollo de un proyecto. En el desarrollo del mismo se produce un hecho luctuoso del que se deriva responsabilidad patrimonial. Si en el Convenio interadministrativo no se determinó la distribución de la responsabilidad entre las diferentes Administraciones públicas, como responderán las Administraciones frente al particular?",
+        "opciones": {
+          "A": "El instrumento jurídico regulador de la actuación conjunta deberá en todo caso determinar la distribución de la responsabilidad entre las diferentes Administraciones públicas.",
+          "B": "La distribución de la responsabilidad entre las diferentes Administraciones públicas se determinará una vez determinada la misma en expediente incoado al efecto.",
+          "C": "Las Administraciones intervinientes responderán frente al particular, en todo caso, de forma solidaria",
+          "D": "Las Administraciones intervinientes responderán frente al particular, en todo caso, de forma mancomunada."
+        }
+      },
+      "eu": {
+        "pagina": 21,
+        "pregunta": "Zuk lan egiten duzun sailean, beste administrazio batekin batera jarduteko formula bat antolatu da, proiektu bat gauzatzeko. Proiektua garatzen ari zela, ondare-erantzukizuna dakarren gertakari tamalgarri bat gertatu da. Administrazioen arteko hitzarmenean ez bazen zehaztu administrazio publiko bakoitzari zer erantzukizun dagokion, nola erantzungo dute administrazioek partikularraren aurrean?",
+        "opciones": {
+          "A": "Nolanahi ere, baterako jarduketa arautzen duen agiri juridikoan zehaztu beharko da nola banatuko den erantzukizuna administrazio publikoen artean.",
+          "B": "Espediente bat irekiko da erantzukizuna zehazteko, eta bertan adierazitako eran banatuko da erantzukizuna administrazio publikoen artean.",
+          "C": "Esku hartzen duten administrazioek izango dute erantzukizuna partikularraren aurrean, betiere era solidarioan.",
+          "D": "Esku hartzen duten administrazioek izango dute erantzukizuna partikularraren aurrean, betiere era mankomunatuan."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 17,
+          "reserva": false,
+          "pagina_es": 42
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 17,
+          "reserva": false,
+          "pagina_es": 58
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-18",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 43,
+        "pregunta": "Le han encomendado a usted la apertura de un expediente disciplinario a una persona que es personal laboral. La normativa que usted tendrá en cuanta para realizar este cometido será:",
+        "opciones": {
+          "A": "El Estatuto de los Trabajadores.",
+          "B": "El Estatuto Básico del Empleado Público.",
+          "C": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+          "D": "Ley 2/1998, de 20 de febrero, de la potestad sancionadora de las Administraciones Públicas de la CAPV."
+        }
+      },
+      "eu": {
+        "pagina": 21,
+        "pregunta": "Langile lan-kontratudun bati diziplina-espedientea irekitzeko agindu dizute. Zeregin hori betetzeko, araudi hau hartuko duzu kontuan:",
+        "opciones": {
+          "A": "Langileen Estatutua.",
+          "B": "Enplegatu Publikoaren Oinarrizko Estatutua.",
+          "C": "39/2015 Legea, urriaren 1ekoa, Administrazio Publikoen Administrazio Prozedura Erkidearena",
+          "D": "2/1998 Legea, otsailaren 20koa, Euskal Autonomia Erkidegoko herri-administrazioen zigortzeko ahalmenari buruzkoa."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 18,
+          "reserva": false,
+          "pagina_es": 43
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 18,
+          "reserva": false,
+          "pagina_es": 59
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-19",
+      "correcta": "B",
+      "anulada": false,
+      "es": {
+        "pagina": 43,
+        "pregunta": "Está usted iniciando un expediente de contratación, para lo que está redactando la memoria justificativa, de iniciación del expediente. En relación a la existencia o no de lotes, usted deberá justificar, según el artículo correspondiente de la Ley de Contratos del Sector Público:",
+        "opciones": {
+          "A": "Los motivos por los que ha decidido dividir en lotes el objeto del contrato.",
+          "B": "Los motivos por los que ha decidido no dividir en lotes el objeto del contrato.",
+          "C": "En la memoria justificativa no es preciso hacer mención a los lotes en que se divide el contrato.",
+          "D": "Ninguna de las anteriores es correcta."
+        }
+      },
+      "eu": {
+        "pagina": 21,
+        "pregunta": "Kontratazio-espediente bati hasiera ematen ari zara eta, horretarako, espedientea hasteko justifikazio-memoria idazten ari zara. Loterik egoteari edo ez egoteari dagokionez, hauxe justifikatu beharko duzu Sektore Publikoko Kontratuei buruzko Legeko dagokion artikuluaren arabera:",
+        "opciones": {
+          "A": "Zergatik erabaki duzun kontratuaren objektua lotetan banatzea.",
+          "B": "Zergatik erabaki duzun kontratuaren objektua lotetan ez banatzea.",
+          "C": "Justifikazio-memorian ez da beharrezkoa kontratua osatzen duten loteak aipatzea",
+          "D": "Erantzun horietako bat ere ez da zuzena."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 19,
+          "reserva": false,
+          "pagina_es": 43
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 19,
+          "reserva": false,
+          "pagina_es": 59
+        }
+      ]
+    },
+    {
+      "id": "cga-20230204-B2-20",
+      "correcta": "D",
+      "anulada": false,
+      "es": {
+        "pagina": 43,
+        "pregunta": "En el Departamento de Igualdad, Justicia y Políticas Sociales se tramitan los cobros de los precios públicos de los informes periciales que realiza el Instituto vasco de Medicina Legal. Una vez transcurrido el plazo fijado para el pago en periodo voluntario sin haberse satisfecho la deuda, se devengarán los recargos del periodo ejecutivo, que son:",
+        "opciones": {
+          "A": "Recargo ejecutivo y recargo de apremio.",
+          "B": "Recargo ejecutivo voluntario y recargo de apremio.",
+          "C": "Recargo ejecutivo, recargo de apremio ordinario y recargo de apremio extraordinario.",
+          "D": "Recargo ejecutivo, recargo de apremio reducido y recargo de apremio ordinario."
+        }
+      },
+      "eu": {
+        "pagina": 21,
+        "pregunta": "Berdintasun, Justizia eta Gizarte Politiketako Sailean izapidetzen dira Auzitegi Medikuntzako Euskal Institutuak egiten dituen peritu-txostenen prezio publikoen kobrantzak. Zorra borondatezko epean ordaintzeko ezarritako epea ordaindu gabe igaro ondoren, epe exekutiboko errekarguak sortuko dira; hau da:",
+        "opciones": {
+          "A": "Errekargu exekutiboa eta premiamendu-errekargua.",
+          "B": "Borondatezko errekargu exekutiboa eta premiamendu-errekargua.",
+          "C": "Errekargu exekutiboa, premiamendu-errekargu arrunta eta aparteko premiamendu errekargua.",
+          "D": "Errekargu exekutiboa, premiamendu-errekargu murriztua eta premiamendu-errekargu arrunta."
+        }
+      },
+      "referencias": [
+        {
+          "modelo": "A",
+          "parte": "B2",
+          "numero": 20,
+          "reserva": false,
+          "pagina_es": 43
+        },
+        {
+          "modelo": "B",
+          "parte": "B1",
+          "numero": 20,
+          "reserva": false,
+          "pagina_es": 59
+        }
+      ]
+    }
+  ]
+}
