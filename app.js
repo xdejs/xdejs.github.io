@@ -23,8 +23,19 @@ const tool=(a,k,title)=>btn(a,icon(k),'tool',`aria-label="${title}" title="${tit
 const panel=(title,body,cls='')=>`<section class="panel ${cls}"><h2>${title}</h2>${body}</section>`;
 const legend=`<div class="legend"><span class="right">Zuzenak</span><span class="wrong">Okerrak</span><span class="blank">Erantzun gabe</span></div>`;
 let db,bank,lookup,state,mode='train',view='home',period=0,busy=false,timer,revision;
-const initial=()=>({version:1,weights:{},history:[],active:null});
+const initial=()=>({version:2,weights:{},history:[],active:null});
 const storageName='aztergela:'+location.pathname.replace(/[^/]*$/,'');
+const sections={all:'Guztira',general:'Orokorra',especifica:'Espezifikoa'};
+let part='all';
+const controls={train:30,sim:30,ratio:20};
+function configure(key,value){
+ if(!Object.hasOwn(controls,key)||!Number.isInteger(value)||value>100||value<(key==='ratio'?0:5)||(key==='sim'&&value%10))return;
+ controls[key]=value;
+}
+try{
+ const prefs=JSON.parse(localStorage.getItem(storageName+':settings')||'{}');
+ for(const k of Object.keys(controls))configure(k,prefs[k]);
+}catch{}
 function openDB(){
  return new Promise((ok,fail)=>{
    const req=indexedDB.open(storageName,1);
@@ -63,29 +74,39 @@ function validate(d){
  const bad=()=>{throw Error('Babeskopia ez da baliozkoa.')};
  const validId=id=>typeof id==='string'&&/^[\w.-]+$/.test(id)&&!Object.hasOwn(Object.prototype,id);
  const validMode=m=>typeof m==='string'&&Object.hasOwn(modes,m);
- const validAnswers=a=>Array.isArray(a)&&a.length===30&&a.every(k=>k===null||letters.includes(k));
+ const validAnswers=a=>Array.isArray(a)&&a.length>=5&&a.length<=100&&a.every(k=>k===null||letters.includes(k));
  const validTime=t=>Number.isSafeInteger(t)&&t>0&&t<8640000000000000;
  const validWeights=w=>w&&typeof w==='object'&&!Array.isArray(w)&&Object.entries(w).every(([id,x])=>validId(id)&&Number.isFinite(x)&&x>=.25&&x<=4);
- if(!d||d.version!==1||!validWeights(d.weights)||!Array.isArray(d.history))bad();
+ if(!d||![1,2].includes(d.version)||!validWeights(d.weights)||!Array.isArray(d.history))bad();
  const history=d.history.map(r=>{
-   if(!validMode(r.mode)||!validTime(r.time)||!validAnswers(r.answers)||!Array.isArray(r.ids)||r.ids.length!==30||
-   new Set(r.ids).size!==30||!r.ids.every(validId)||typeof r.keys!=='string'||!/^[ABCD]{30}$/.test(r.keys))bad();
+   if(!validMode(r.mode)||!validTime(r.time)||!validAnswers(r.answers)||!Array.isArray(r.ids)||r.ids.length!==r.answers.length||
+   new Set(r.ids).size!==r.ids.length||!r.ids.every(validId)||typeof r.keys!=='string'||r.keys.length!==r.ids.length||!/^[ABCD]+$/.test(r.keys))bad();
    const {mode,time,answers,ids,keys}=r;
-   return {mode,time,answers,ids,keys,...Motor.grade([...keys].map(key=>({key})),answers)};
+   const parts=r.parts??ids.map(id=>lookup.get(id)?.part||'general');
+   if(!Array.isArray(parts)||parts.length!==ids.length||parts.some(p=>!['general','especifica'].includes(p)))bad();
+   return {mode,time,answers,ids,keys,parts,...Motor.grade([...keys].map(key=>({key})),answers)};
  });
  const a=d.active;
  if(a!==null){
-   if(!a||!validMode(a.mode)||!validAnswers(a.answers)||!Array.isArray(a.items)||a.items.length!==30||
-     new Set(a.items.map(i=>i.id)).size!==30||!a.items.every(i=>validId(i.id)&&letters.includes(i.key)&&
+   if(!a||!validMode(a.mode)||!validAnswers(a.answers)||!Array.isArray(a.items)||a.items.length!==a.answers.length||
+     new Set(a.items.map(i=>i.id)).size!==a.items.length||!a.items.every(i=>validId(i.id)&&letters.includes(i.key)&&
      typeof i.text==='string'&&typeof i.context==='string'&&Array.isArray(i.opts)&&i.opts.length===4&&i.opts.every(x=>typeof x==='string'))||
-     !Number.isInteger(a.pos)||a.pos<0||a.pos>=30||!['exam','review'].includes(a.phase)||
+     !Number.isInteger(a.pos)||a.pos<0||a.pos>=a.items.length||!['exam','review'].includes(a.phase)||
      !validWeights(a.relaxed)||!a.items.every(q=>Object.hasOwn(a.relaxed,q.id)))bad();
+   a.items=a.items.map(q=>{
+     const current=lookup.get(q.id);
+     const merged=current?.key===q.key?{...current,...q}:{...q};
+     merged.part??='general';
+     if(!['general','especifica'].includes(merged.part))bad();
+     for(const k of ['why','ref','url'])if(typeof merged[k]!=='string')merged[k]='';
+     return merged;
+   });
    if(a.phase==='review'){
      const last=history.at(-1);
-     if(!last||last.mode!==a.mode||a.items.some((q,i)=>q.id!==last.ids[i]||q.key!==last.keys[i]||a.answers[i]!==last.answers[i]))bad();
+     if(!last||last.ids.length!==a.items.length||last.mode!==a.mode||a.items.some((q,i)=>q.id!==last.ids[i]||q.key!==last.keys[i]||a.answers[i]!==last.answers[i]))bad();
    }
  }
- return {version:1,history,weights:d.weights,active:a};
+ return {version:2,history,weights:d.weights,active:a};
 }
 function toast(text){
  const t=$('#toast');t.hidden=false;t.textContent=text;clearTimeout(timer);timer=setTimeout(()=>t.hidden=true,3500);
@@ -100,36 +121,79 @@ const tabs=()=>`<div class="tabs">${Object.entries(modes).map(([k,t])=>btn('mode
 const header=title=>`<header><div class="row shell">${title?tool('home','back','Hasiera')+'<strong>'+title+'</strong>':''}<div class="row">${!title?tool('stats','chart','Estatistikak'):''}${tool('settings','settings','Ezarpenak')}</div></div></header>`;
 // The last result stays hidden until its review ends.
 const reviewedCount=()=>state.history.length-(state.active?.phase==='review'?1:0);
-const records=()=>state.history.slice(0,reviewedCount()).filter(r=>r.mode===mode).map((r,i)=>({...r,order:i+1}));
-function coverage(rows){
+const records=(section=part)=>state.history.slice(0,reviewedCount())
+ .filter(r=>r.mode===mode).map(r=>Motor.forPart(r,section)).filter(Boolean)
+ .map((r,i)=>({...r,order:i+1}));
+function coverage(rows,section='all'){
+ const size=bank.filter(q=>section==='all'||q.part===section).length;
  const seen=new Set(rows.flatMap(r=>r.ids).filter(id=>lookup.has(id)));
- return `<div class="coverage"><div class="row"><strong>Landutako galderak</strong><b>${seen.size} / ${bank.length}</b></div>
- <progress value="${seen.size}" max="${bank.length}" aria-label="Landutako galderak"></progress></div>`;
+ return `<div class="coverage"><div class="row"><strong>Landutako galderak</strong><b>${seen.size} / ${size}</b></div>
+ <progress value="${seen.size}" max="${size||1}" aria-label="Landutako galderak"></progress></div>`;
 }
+function distribution(){
+ return Motor.plan(bank,mode,controls[mode],controls.ratio);
+}
+function planText(p){
+ if(!p.ready){
+   const missing=[p.needG?p.needG+' galdera orokor':'',p.needE?p.needE+' galdera espezifiko':''].filter(Boolean).join(' eta ');
+   return `<strong>${p.general} orokor · ${p.specific} espezifiko</strong><small>Falta direnak: ${missing}.</small>`;
+ }
+ return `<strong>${p.general} orokor · ${p.specific} espezifiko</strong>`+
+   (p.adjusted?'<small>Ez dago nahikoa galdera aukeratutako proportzioa betetzeko. Beste atalekoekin osatu dugu testa.</small>':'');
+}
+function configPanel(p){
+ const training=mode==='train',g=training?controls.ratio:30;
+ const sizes=Array.from({length:training?96:10},(_,i)=>training?i+5:(i+1)*10);
+ return `<div class="config">
+ <label class="row" for="size">Galdera kopurua<select id="size">${sizes.map(n=>`<option value="${n}" ${n===p.n?'selected':''}>${n}</option>`).join('')}</select></label>
+ <div class="row ratios"><span>Orokorra <b id="g">% ${g}</b></span><span>Espezifikoa <b id="e">% ${100-g}</b></span></div>
+ ${training?`<input aria-label="Galdera orokorren ehunekoa" id="ratio" type="range" min="0" max="100" step="1" value="${g}">`:'<div class="fixed-ratio"></div>'}
+ <div id="composition" aria-live="polite">${planText(p)}</div></div>`;
+}
+function changeSetup(e){
+ const id=e.target.id;
+ if(view!=='home'||state.active||!['size','ratio'].includes(id))return;
+ configure(id==='size'?mode:'ratio',Number(e.target.value));
+ try{localStorage.setItem(storageName+':settings',JSON.stringify(controls))}catch{}
+ const p=distribution();
+ if(mode==='train'){
+   $('#g').textContent='% '+controls.ratio;
+   $('#e').textContent='% '+(100-controls.ratio);
+ }
+ $('#composition').innerHTML=planText(p);
+ $('[data-act="start"]').disabled=!p.ready;
+}
+document.addEventListener('input',changeSetup);
+document.addEventListener('change',changeSetup);
 function home(){
- const a=state.active;if(a)mode=a.mode;const rows=records();
- const hero=`<section class="hero"><div class="art"></div>
+ const a=state.active;if(a)mode=a.mode;const rows=records('all'),p=distribution();
+ const hero=`<section class="hero${a?'':' setup'}"><div class="art"></div>
  <div class="kicker">${a?'SAIOA HASITA':'GAINDITZEKO · % 65'}</div>
- <h1>${a?(a.pos+1)+' / 30':'30 galdera'}</h1>
- <p>${a?(a.phase==='review'?'Berrikuspena':modes[a.mode]):mode==='train'?'Gehiago landu huts egindako galderak.':'Galdera guztiek aukera bera dute.'}</p>
- ${btn(a?'resume':'start',(a?'Jarraitu':'Azterketa hasi')+icon('arrow'),'start')}</section>`;
+ <h1>${a?(a.pos+1)+' / '+a.items.length:modes[mode]}</h1>
+ <p>${a?(a.phase==='review'?'Berrikuspena':modes[a.mode]):mode==='train'?'Gehiago landu huts egindako galderak.':'Atal bakoitzean galdera guztiak probabilitate berarekin hautatzen dira.'}</p>
+ ${a?'':configPanel(p)}
+ ${btn(a?'resume':'start',(a?'Jarraitu':'Azterketa hasi')+icon('arrow'),'start',a||p.ready?'':'disabled')}</section>`;
  return header()+`<main class="shell home"><div class="study">${a?'':tabs()}${hero}
  ${a?(a.phase==='review'?'':btn('discard','Saioa baztertu','subtle')):btn('reset',icon('refresh')+'Pisuak berrezarri','subtle')}</div>
  <section class="panel latest"><div class="row"><h2>Azken 10 emaitzak</h2>${icon('trend')}</div>
- <div class="legend"><span>Puntuazioa</span><span class="cut">Gainditzeko muga</span></div>
+ <div class="legend"><span>Puntuazioa (%)</span><span class="cut">Gainditzeko muga</span></div>
  ${Charts.timeline(rows.slice(-10),false,true)}${coverage(rows)}
  ${btn('stats','Estatistikak ikusi'+icon('chev'),'link wide')}</section></main>`;
 }
 function breakdown(r){
  return `<div class="breakdown">${Object.entries(resultText).map(([k,t])=>`<div class="${k}"><b>${r[k]}</b>${t}</div>`).join('')}</div>`;
 }
-function summary(r){
+function summary(r,section='all'){
+ const detail=section==='all'?['general','especifica'].map(k=>{
+   const f=Motor.forPart(r,k);
+   return f?`<div class="row subscore"><span>${sections[k]} · ${f.n} galdera</span><b>% ${num(f.score)}</b></div>`:'';
+ }).join(''):'';
  return `<div class="summary"><span class="badge ${r.pass?'right':'wrong'}">${r.pass?'Gaindituta':'Gainditu gabe'}</span>
- <h1>${num(r.score)} <small>/ 30</small></h1><p>Gainditzeko muga · 19,5 puntu</p>${breakdown(r)}</div>`;
+ <h1>% ${num(r.score)}</h1><p>${num(r.points)} / ${r.n} puntu · Gainditzeko muga % 65</p>${breakdown(r)}${detail}</div>`;
 }
 function result(){
  return header('Emaitza')+`<main class="narrow"><section class="panel">${summary(state.history.at(-1))}
- ${btn('start','Beste azterketa bat egin'+icon('arrow'),'primary wide')+btn('home','Hasierara itzuli','link wide')}</section></main>`;
+ ${btn(distribution().ready?'start':'home',distribution().ready?'Beste azterketa bat egin'+icon('arrow'):'Konfiguratu azterketa','primary wide')+btn('home','Hasierara itzuli','link wide')}</section></main>`;
 }
 function question(){
  const a=state.active, i=a.pos,q=a.items[i], ans=a.answers[i], review=a.phase==='review';
@@ -140,17 +204,19 @@ function question(){
    return btn('answer:'+k,`<b>${k}</b><span>${esc(text)}</span>${tone?icon(tone==='wrong'?'x':tone==='blank'?'info':'check'):''}`,'option '+tone,
       review?`disabled ${hint?'aria-label="'+hint+': '+esc(text)+'"':''}`:`aria-pressed="${is}"`);
  }).join('');
- const last=i===29;
+ const last=i===a.items.length-1;
+ const explanation=review&&q.why?`<section class="explanation"><h2>Azalpena</h2><p>${esc(q.why)}</p>
+ ${q.ref?`<small>Erreferentzia · ${/^https:\/\//i.test(q.url)?`<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer">${esc(q.ref)}</a>`:esc(q.ref)}</small>`:''}</section>`:'';
  return `<main class="narrow exam">
  <div class="row"><strong>${review?'Berrikuspena':modes[a.mode]}</strong>
- <b>${i+1} / 30</b>${tool('pause','x','Gorde eta irten')}</div>
- <progress value="${i+1}" max="30" aria-label="Galdera"></progress>
+ <b>${i+1} / ${a.items.length}</b>${tool('pause','x','Gorde eta irten')}</div>
+ <progress value="${i+1}" max="${a.items.length}" aria-label="Galdera"></progress>
  ${q.context?`<aside><strong>Testuingurua</strong><br>${esc(q.context)}</aside>`:''}
- <h1 tabindex="-1">${esc(q.text)}</h1>
+ <small class="part-label">${sections[q.part]}</small>\n <h1 tabindex="-1">${esc(q.text)}</h1>
  <div class="options">${buttons}</div>
  ${review?`<p class="feedback ${Motor.mark(q,ans)}">${!ans?'Erantzun gabe utzi duzu. Erantzun zuzena urdinez ageri da.':ans===q.key?'Zuzen erantzun duzu.':'Oker erantzun duzu. Erantzun zuzena berdez ageri da.'}</p>`:
  `<p class="muted">${ans?'Sakatu berriro aukera erantzuna kentzeko.':'Erantzun gabe utz dezakezu.'}</p>`}
- <nav><div class="row">
+ ${explanation}\n <nav><div class="row">
  ${btn('prev',icon('back')+'Aurrekoa','soft',i===0?'disabled':'')}
  ${btn(last?(review?'reveal':'finish'):'next',(last?(review?'Emaitza ikusi':'Amaitu'):'Hurrengoa')+icon(last?'check':'arrow'),'primary')}</div></nav></main>`;
 }
@@ -180,19 +246,20 @@ function stats(){
  }).join('')}</div>
  <div class="legend"><span class="right">Gaindituta</span><span class="wrong">Gainditu gabe</span></div>
  <small>Zaharrenetik berrienera. Sakatu laukitxo bat xehetasunak ikusteko.</small>`;
- return header('Estatistikak')+`<main class="shell stats">${tabs()}${control}
+ return header('Estatistikak')+`<main class="shell stats">${tabs()}
+ <div class="part-tabs">${Object.entries(sections).map(([k,t])=>btn('section:'+k,t,'',`aria-pressed="${part===k}"`)).join('')}</div>${control}
  ${n?`<div class="columns"><div>
- ${panel('Emaitzen bilakaera',`<div class="legend"><span>Puntuazioa</span><span class="cut">Muga</span>${n>=10?'<span class="avg">10eko batezbesteko mugikorra</span>':''}</div>
+ ${panel('Emaitzen bilakaera',`<div class="legend"><span>Puntuazioa (%)</span><span class="cut">Muga</span>${n>=10?'<span class="avg">10eko batezbesteko mugikorra</span>':''}</div>
  ${Charts.timeline(rows)}
  <h2>Erantzunen banaketa</h2>${legend}${Charts.timeline(rows,true)}
- <small>Azterketa bakoitzeko 30 galderen gainean</small>`)}
- ${panel('Puntuazioen banaketa',`<div class="legend"><span>Batezbestekoa · ${num(rows.reduce((s,r)=>s+r.score,0)/n)}</span><span class="cut">Muga · 19,5</span></div>
- ${Charts.density(rows)}<small>${n<10?'10 emaitzatik aurrera dentsitate-kurba ikusiko duzu.':'Dentsitate estimatua · Puntuak'}</small>`)}
+ <small>Hautatutako ataleko galderen ehunekoak</small>`)}
+ ${panel('Puntuazioen banaketa',`<div class="legend"><span>Batezbestekoa · % ${num(rows.reduce((s,r)=>s+r.score,0)/n)}</span><span class="cut">Muga · % 65</span></div>
+ ${Charts.density(rows)}<small>${n<10?'10 emaitzatik aurrera dentsitate-kurba ikusiko duzu.':'Dentsitate estimatua · Puntuazioa (%)'}</small>`)}
  </div><div>
  ${panel(period===20?'Azken 20 azterketak':'Azken 50 azterketak',grid)}
- <section class="panel">${coverage(rows)}</section>
+ <section class="panel">${coverage(rows,part)}</section>
  ${panel('Galderarik zailenak',hard(rows))}
- ${panel('Azterketen historia',`<details><summary>Emaitza guztiak ikusi (${n})</summary>${[...rows].reverse().map(r=>btn('record:'+r.order,`<span>${r.order}. · ${date(r.time)}</span><b>${num(r.score)} / 30</b>`,'record')).join('')}</details>`)}
+ ${panel('Azterketen historia',`<details><summary>Emaitza guztiak ikusi (${n})</summary>${[...rows].reverse().map(r=>btn('record:'+r.order,`<span>${r.order}. · ${date(r.time)}</span><b>% ${num(r.score)}</b>`,'record')).join('')}</details>`)}
  </div></div>`:panel('Oraindik ez dago emaitzarik','<p>Amaitu lehen azterketa hemen zure bilakaera ikusteko.</p>'+btn('home','Hasierara itzuli','primary wide'))}
  ${btn('reset-stats',icon('refresh')+'Estatistikak berrezarri','subtle reset-stats',reviewedCount()?'':'disabled')}</main>`;
 }
@@ -203,9 +270,9 @@ function render(top=true){
 }
 function go(next){view=next;render()}
 function settings(){
- pop('Ezarpenak',`<p><b>${bank.length} galdera</b> · Azterketako 30 galdera</p>
- <p>Zuzenak +1 · Okerrak −⅓ · Erantzun gabe 0. Gainditzeko 19,5 puntu behar dira (% 65).</p>
- <details><summary>Nola aukeratzen dira galderak?</summary><p>Entrenamenduan, huts egindako galderak maizago agertzen dira. Simulakroan, denek aukera bera dute. Bi moduek entrenamenduko pisuak eguneratzen dituzte.</p>
+ pop('Ezarpenak',`<p><b>${bank.length} galdera</b> · ${bank.filter(q=>q.part==="general").length} orokor · ${bank.filter(q=>q.part==="especifica").length} espezifiko</p>
+ <p>Zuzenak +1 · Okerrak −⅓ · Erantzun gabe 0. Gainditzeko gehieneko puntuazioaren % 65 behar da.</p>
+ <details><summary>Nola aukeratzen dira galderak?</summary><p>Entrenamenduan, huts egindako galderak maizago agertzen dira. Simulakroan, % 30 orokorrak dira eta % 70 espezifikoak. Atal bakoitzean probabilitate bera dute guztiek. Bi moduek entrenamenduko pisuak eguneratzen dituzte.</p>
  <p>Saio bakoitzean pisuak % 20 hurbiltzen dira 1era. Ondoren, erantzun zuzenek pisua 0,6z biderkatzen dute, okerrek 2,5ez eta erantzun gabekoek 1,4z. Mugak: 0,25 eta 4.</p></details>
  <details><summary>iPhonean erabiltzeko</summary><p>Safarian, sakatu Partekatu eta gehitu webgunea hasierako pantailan. Ireki ikono berritik Internetera konektatuta, eta erabili beti ikono bera. Aurretik nabigatzailean aritu bazara, esportatu datuak eta inportatu aplikazioan.</p></details>
  <h3>Babeskopia</h3><p>Datuak gailu honetan gordetzen dira. Esportatu kopia bat tarteka eta gailua aldatu aurretik.</p>
@@ -240,9 +307,10 @@ async function action(key){
  }
  if(act==='mode'){mode=arg;return render(false)}
  if(act==='home'){if(a)mode=a.mode;return go('home')}
- if(act==='stats'){period=0;return go('stats')}
+ if(act==='section'){part=arg;return render(false)}
+ if(act==='stats'){part='all';period=0;return go('stats')}
  if(act==='record'){
-   const r=records()[+arg-1];return pop(arg+'. azterketa',`<small>${date(r.time)} · ${modes[mode]}</small>`+summary(r));
+   const r=records()[+arg-1];return pop(arg+'. azterketa',`<small>${date(r.time)} · ${modes[mode]} · ${sections[part]}</small>`+summary(r,part));
  }
  if(act==='reset-stats'&&reviewedCount()){
    return confirmAction('Estatistikak berrezarri?','Entrenamendu eta simulakro guztien historia ezabatuko da. Galderen pisuak eta uneko saioa mantenduko dira. Ezin da desegin.','reset-stats-ok','Ezabatu','Utzi');
@@ -258,10 +326,12 @@ async function action(key){
  if(act==='resume'&&a){mode=a.mode;return go('exam')}
  if(act==='start'&&!a){
    navigator.storage?.persist?.().catch(()=>{});
+   const plan=distribution();
+   if(!plan.ready)return go('home');
    const weights=bank.map(q=>state.weights[q.id]??1);
-   const items=Motor.sample(weights,mode==='sim').map(i=>bank[i]);
+   const items=Motor.draw(bank,state.weights,mode,plan);
    const relaxed=Object.fromEntries(bank.map((q,i)=>[q.id,Motor.relax(weights[i])]));
-   await commit({...state,active:{items,mode,relaxed,phase:'exam',pos:0,answers:Array(30).fill(null)}});
+   await commit({...state,active:{items,mode,relaxed,phase:'exam',pos:0,answers:Array(items.length).fill(null)}});
    return go('exam');
  }
  if(!a)return;
@@ -277,21 +347,21 @@ async function action(key){
    document.querySelector('[data-act="answer:'+arg+'"]').focus({preventScroll:true});return;
  }
  if(act==='prev'||act==='next'){
-   const pos=a.pos+(act==='prev'?-1:1);if(pos<0||pos>=30)return;
+   const pos=a.pos+(act==='prev'?-1:1);if(pos<0||pos>=a.items.length)return;
    await commit({...state,active:{...a,pos}});return render();
  }
- if(act==='finish'&&!review&&a.pos===29){
+ if(act==='finish'&&!review&&a.pos===a.items.length-1){
    const blank=a.answers.filter(x=>!x).length;
    return confirmAction('Azterketa amaitu nahi duzu?',blank?`Erantzun gabeko galderak: ${blank}. Amaitu ondoren ezin izango dituzu erantzunak aldatu.`:'Amaitu ondoren ezin izango dituzu erantzunak aldatu.','finish-ok','Amaitu','Itzuli');
  }
- if(act==='finish-ok'&&!review&&a.pos===29){
+ if(act==='finish-ok'&&!review&&a.pos===a.items.length-1){
    const weights={...state.weights,...a.relaxed};
    a.items.forEach((q,i)=>weights[q.id]=Motor.adjust(weights[q.id],Motor.mark(q,a.answers[i])));
-   const r={time:Date.now(),mode:a.mode,ids:a.items.map(q=>q.id),keys:a.items.map(q=>q.key).join(''),answers:a.answers,...Motor.grade(a.items,a.answers)};
+   const r={time:Date.now(),mode:a.mode,ids:a.items.map(q=>q.id),parts:a.items.map(q=>q.part),keys:a.items.map(q=>q.key).join(''),answers:a.answers,...Motor.grade(a.items,a.answers)};
    await commit({...state,weights,history:[...state.history,r],active:{...a,phase:'review',pos:0}});
    dialog.close();return render();
  }
- if(act==='reveal'&&review&&a.pos===29){
+ if(act==='reveal'&&review&&a.pos===a.items.length-1){
    await commit({...state,active:null});mode=a.mode;return go('result');
  }
 }
@@ -306,7 +376,7 @@ async function init(){
  }
  const data=window.AZTERGELA_BANK||await fetch('./preguntas.json',{cache:'no-cache'}).then(r=>r.json());
  bank=Motor.bank(data);lookup=new Map(bank.map(q=>[q.id,q]));
- state=await openDB();mode=state.active?.mode||state.history.at(-1)?.mode||'train';
+ state=validate(await openDB());mode=state.active?.mode||state.history.at(-1)?.mode||'train';
  go(state.active?'exam':'home');
 }
 init().catch(error);

@@ -1,4 +1,4 @@
-const prefix='aztergela-'+self.registration.scope+'-',cacheName=prefix+'v2';
+const prefix='aztergela-'+self.registration.scope+'-',cacheName=prefix+'v3';
 const files=['./','./index.html','./style.css','./motor.js','./grafikoak.js','./app.js','./ikurra.svg','./azterketa.svg','./apple-touch-icon.png','./icon-192.png','./icon-512.png','./app.webmanifest','./preguntas.json'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const store=await caches.open(cacheName);
@@ -19,7 +19,7 @@ self.addEventListener('fetch',event=>{
        const r=await fetch(req,{signal:AbortSignal.timeout(4500)});
        if(!r.ok)throw Error();
        const data=await r.clone().json();
-       if(!Array.isArray(data.preguntas)||data.preguntas.length<30)throw Error();
+       if(!Array.isArray(data.preguntas)||data.preguntas.length<5)throw Error();
        await cache.put(req,r.clone());
        return r;
      }catch{if(saved)return saved}
